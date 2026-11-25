@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "status": "verified_pinned_source",
+  "storyboard": {
+    "repository": "wakazhangjiahuang/ai-video-storyboard",
+    "asset_ref": "df2d353be470d411fc1f3a523cb513a2f34ba09f",
+    "entrypoint": "knowledge/index.json",
+    "optional_indexes": {
+      "talking": "indexes/REF-BASE10/S06.json",
+      "tutorial": "indexes/REF-BASE10/S04.json",
+      "comparison": "indexes/REF-BASE10/S08.json",
+      "sound": "indexes/KB-CINEMA/S11.json"
+    }
+  },
+  "spoken": {
+    "repository": "wakazhangjiahuang/spoken-script-knowledge-base",
+    "visibility_required": "private",
+    "visibility": "private",
+    "asset_ref": "9131e817f68679771774c8edba028bdd33cfdb00",
+    "manifest_ref": "9131e817f68679771774c8edba028bdd33cfdb00",
+    "manifest_sha256": "1843215407221100849334b9ca80864b1545404964838e6dba6344d9c2269c06",
+    "version": "2.0.0",
+    "base_path": "compat/v2.0.0/",
+    "manifest_path": "compat/v2.0.0/KB-MANIFEST.json",
+    "checked_at": "2026-11-25"
+  },
+  "fallback": "kb-snapshot",
+  "checked_at": "2026-11-25",
+  "bundled_snapshot": {
+    "version": "2.0.0",
+    "path": "kb-snapshot",
+    "manifest_sha256": "1843215407221100849334b9ca80864b1545404964838e6dba6344d9c2269c06"
+  }
+}
