@@ -1,0 +1,537 @@
+{
+  "schema_version": 1,
+  "version": "2026-11-25.1",
+  "assets": [
+    {
+      "path": "assets/ai-video-a01-v5-01.jsonl",
+      "sha256": "66968da610819e7ab2a64eb7ed50a3e5040638f9fadb908682a6de56822452b5",
+      "records": 3,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "benchmark_reference_only"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/ai-video-a01-v5-02.jsonl",
+      "sha256": "18d2fe8e010a392fd4e67103b4ddb4e449764b582c876cc29da8606b0f1bda4e",
+      "records": 4,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "benchmark_reference_only"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/ai-video-a01-v5-03.jsonl",
+      "sha256": "5bfafee3f3b5ed46968ca9c19742b68296fc7a68d5bc35c87d4ece31f6a86fb5",
+      "records": 2,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "benchmark_reference_only"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/ai-video-guide-01.jsonl",
+      "sha256": "00b9cc1fa05610c4287cd9f6876b00fbb72bf40176a313ba5f3924d6aeb90265",
+      "records": 9,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/ai-video-guide-02.jsonl",
+      "sha256": "34fe487dbdea82155f16c833203dafcdd1b666b86d24489662f4e6d7c3d3ddef",
+      "records": 6,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "current_guidance",
+        "reference_only"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/ai-video-six-samples-01.jsonl",
+      "sha256": "00ab9dfba3e0b012adcb1d43fc9598b1b81b0ba3e00806672ecc9c15b10b73e4",
+      "records": 6,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "candidate_not_performance_verified",
+        "reference_only"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/ai-video-six-samples-02.jsonl",
+      "sha256": "d19375dfc5b682c002b56ae9e829ad9b4c96021c5d41fc3c30d663a500f9e706",
+      "records": 2,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "candidate_not_performance_verified",
+        "reference_only"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/history-01.jsonl",
+      "sha256": "3fda6f0c81078749c2c45280b27ebd19944dc970b8d48448de4234ee6c0b20a4",
+      "records": 11,
+      "kinds": [
+        "archive"
+      ],
+      "statuses": [
+        "historical_only"
+      ],
+      "domains": [
+        "shared"
+      ],
+      "platforms": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "path": "assets/history-02.jsonl",
+      "sha256": "54e18ab3448c2fd6f4ccef4e45e0a42ef69ce1d85529bb1e012052f523db786a",
+      "records": 10,
+      "kinds": [
+        "archive"
+      ],
+      "statuses": [
+        "historical_only"
+      ],
+      "domains": [
+        "shared"
+      ],
+      "platforms": [
+        "channels",
+        "douyin"
+      ]
+    },
+    {
+      "path": "assets/history-03.jsonl",
+      "sha256": "614b20ad1969402bf17d1d92c7be2f238497677af6c483454ea307c281a750b3",
+      "records": 3,
+      "kinds": [
+        "archive"
+      ],
+      "statuses": [
+        "historical_only"
+      ],
+      "domains": [
+        "shared"
+      ],
+      "platforms": [
+        "channels"
+      ]
+    },
+    {
+      "path": "assets/illustration-editorial-examples-01.jsonl",
+      "sha256": "222401de92339e3379103a3296d7744df363cc2fdebefb606dae495bb3724984",
+      "records": 3,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "editorial_reference"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "xiaohongshu"
+      ]
+    },
+    {
+      "path": "assets/illustration-editorial-examples-02.jsonl",
+      "sha256": "383e92e8e1a23b308757557cde8813ad3bcfce6df4e2730e75f5230c26a334c0",
+      "records": 3,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "editorial_reference"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "xiaohongshu"
+      ]
+    },
+    {
+      "path": "assets/illustration-editorial-examples-03.jsonl",
+      "sha256": "e9dbc37dec4e99cfedb573ddd1cfa3a021d9519ab432706ad4d5fd75e12ff5ac",
+      "records": 3,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "editorial_reference"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "douyin"
+      ]
+    },
+    {
+      "path": "assets/illustration-editorial-examples-04.jsonl",
+      "sha256": "f92b074cfa63ce3bfc10d3034b37775d57be75ba2709245ccfc1314df8964f8e",
+      "records": 3,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "editorial_reference"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "douyin"
+      ]
+    },
+    {
+      "path": "assets/illustration-editorial-examples-05.jsonl",
+      "sha256": "cbecf7f08c80a6b8fb16fbfcab9e062befac7e345041b717185312dd74d41d16",
+      "records": 3,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "editorial_reference"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "channels"
+      ]
+    },
+    {
+      "path": "assets/illustration-editorial-examples-06.jsonl",
+      "sha256": "87e3f3d33d906b015dba943e272aec91c8ea985deb639be5d61784e1508ab294",
+      "records": 3,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "editorial_reference"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "channels"
+      ]
+    },
+    {
+      "path": "assets/illustration-guide-01.jsonl",
+      "sha256": "05a4917a18959dcd185299c0d88693410d588ee1d76e65bbf4dc28b03ab57c9e",
+      "records": 12,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/illustration-guide-02.jsonl",
+      "sha256": "8c116d7cb886b83b610668b0b61f06b1081d25d9aaff09deac9c1a5da88a3c0f",
+      "records": 6,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "current_guidance",
+        "reference_only"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/illustration-topic-workbench-01.jsonl",
+      "sha256": "1c21be9d85e6bc46322cb1ea22b4f8fae5fea20ff02061ca92ec544a1543a200",
+      "records": 6,
+      "kinds": [
+        "topic"
+      ],
+      "statuses": [
+        "reference_only"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/illustration-topic-workbench-02.jsonl",
+      "sha256": "badfda0c9a44e5152710f2d0844b5a3bb19d219529d09b2c11a35c161e270e3c",
+      "records": 6,
+      "kinds": [
+        "topic"
+      ],
+      "statuses": [
+        "reference_only"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/illustration-topic-workbench-03.jsonl",
+      "sha256": "fd841b4b8aa4674a65d734055c5bd970acd77eda9132b45ff2e1e6fb7ab219b8",
+      "records": 9,
+      "kinds": [
+        "topic"
+      ],
+      "statuses": [
+        "reference_only"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/illustration-topic-workbench-04.jsonl",
+      "sha256": "ec1c4e8095b2d221151e7344582228b2f9801f41bba042a6041766af0f9d44d4",
+      "records": 2,
+      "kinds": [
+        "topic"
+      ],
+      "statuses": [
+        "reference_only"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/research-01.jsonl",
+      "sha256": "de5cf4fa17e23e0b7141cc2e0672c0f4f481204481310b68c304986b3cb483fc",
+      "records": 18,
+      "kinds": [
+        "external_project",
+        "method",
+        "platform_hypothesis",
+        "platform_rule",
+        "viral_candidate"
+      ],
+      "statuses": [
+        "current_guidance",
+        "official_source",
+        "reported_performance_only",
+        "research_reference",
+        "working_hypothesis"
+      ],
+      "domains": [
+        "shared"
+      ],
+      "platforms": [
+        "channels",
+        "douyin",
+        "shared",
+        "xiaohongshu"
+      ]
+    }
+  ],
+  "originals": [
+    {
+      "filename": "AI视频指导书(9).docx",
+      "path": "originals/ai-video-guide.docx",
+      "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802"
+    },
+    {
+      "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+      "path": "originals/illustration-guide.docx",
+      "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926"
+    },
+    {
+      "filename": "18插画口播稿（标准样例）(2).xlsx",
+      "path": "originals/illustration-editorial-examples.xlsx",
+      "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e"
+    },
+    {
+      "filename": "插画赛道选题工作台清单(1).xlsx",
+      "path": "originals/illustration-topic-workbench.xlsx",
+      "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6"
+    },
+    {
+      "filename": "仨藏AI视频-标杆70分样稿V5.0(1)(3).md",
+      "path": "originals/ai-video-a01-v5.md",
+      "sha256": "0addececd9874fc6fd0189d300ea9fd20519533694d4003261d16fb7143ba91f"
+    },
+    {
+      "filename": "仨藏_AI视频营销表达方法论与六条60分合格样稿(1)(3).md",
+      "path": "originals/ai-video-six-samples.md",
+      "sha256": "8e44a1de96aa496eb313bb1ed7fbd8d2e71485edf6c6e66eb42938a8b0888fcd"
+    }
+  ],
+  "archives": [
+    {
+      "path": "archive/github-v1.4.1.zip",
+      "sha256": "ac1a461c48d6540588528a35b2c13917f6e3f6529a1d20f0c627e2ef584d263b",
+      "files": 78,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "2fbb4116a1d888f1663f9f54c0570733883b7c3f",
+        "path": ".",
+        "manifest_assets": 76,
+        "manifest_unmatched_paths": []
+      },
+      "status": "historical_only"
+    },
+    {
+      "path": "archive/github-v2.0.0.zip",
+      "sha256": "1fcbc5b1ace36b4e06bd1538fe8190e2e61b8b653f59002be875da27ebbfc522",
+      "files": 100,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "917e31c8dae9caf70979ecca479c5d626014763a",
+        "path": "releases/2.0.0/assets/kb-snapshot",
+        "manifest_assets": 99,
+        "manifest_unmatched_paths": []
+      },
+      "status": "historical_only"
+    },
+    {
+      "path": "archive/github-v2.1.0.zip",
+      "sha256": "58cb3f82178a96e135f953efab105eb44764a00f22cca1ca9ae3dd1505fd628d",
+      "files": 101,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "09c48325c9ea28cf7776f576385a6905986422bc",
+        "path": "releases/2.1.0/assets/kb-snapshot",
+        "manifest_assets": 100,
+        "manifest_unmatched_paths": []
+      },
+      "status": "historical_only"
+    },
+    {
+      "path": "archive/github-v2.3.0.zip",
+      "sha256": "1d1fe9e740b2bf377061f04dc0e0cc1572ca5dd951027383dcbc8335799ab06c",
+      "files": 111,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": []
+      },
+      "status": "historical_only"
+    },
+    {
+      "path": "archive/github-v3.1.0.zip",
+      "sha256": "6c22f49d407f40a58fab08ebcee1093cfec1779205af8f6834b5753e09ea0ff4",
+      "files": 81,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "0a50baaf9585ef05e1819fa53d7cd9715a3c25a9",
+        "path": "releases/3.1.0/assets/kb-snapshot",
+        "manifest_assets": 80,
+        "manifest_unmatched_paths": []
+      },
+      "status": "historical_only"
+    },
+    {
+      "path": "archive/github-v2.0.0.zip",
+      "sha256": "1fcbc5b1ace36b4e06bd1538fe8190e2e61b8b653f59002be875da27ebbfc522",
+      "files": 100,
+      "source": {
+        "filename": "AI口播自动化系统（WorkBuddy）_v2.1.0.zip",
+        "sha256": "7e2833664a062bd336ffd796a56516b8af425af5187bc24d91c7c8601b926ac3",
+        "path": "02_系统/spoken-script-engine/assets/kb-snapshot",
+        "files_different_from_github_v2.3.0": 3
+      },
+      "status": "historical_only"
+    }
+  ],
+  "counts_by_status": {
+    "current_guidance": 32,
+    "reference_only": 28,
+    "editorial_reference": 18,
+    "benchmark_reference_only": 9,
+    "candidate_not_performance_verified": 6,
+    "historical_only": 24,
+    "official_source": 3,
+    "working_hypothesis": 3,
+    "reported_performance_only": 3,
+    "research_reference": 7
+  }
+}
