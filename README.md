@@ -16,3 +16,7 @@
 ## 读取
 
 GitHub MCP 先核对仓库可见性，再读取根登记和固定 SHA 的 manifest、分片。需要按条件搜索时，调用口播稿引擎的 `knowledge-mcp/` 中的只读 stdio 服务。A/B 使用同一个登记版本。升级时先提交资产和 manifest，再在第二个提交注册快照。另有旧 WorkBuddy 本地重连说明见 [WORKBUDDY.md](WORKBUDDY.md)。
+
+## 历史建库与录入资料
+
+[查看首次建库、历版目录、逐条录入和原件恢复核对](history/README.md)。

@@ -1,0 +1,149 @@
+{
+  "snapshots": [
+    {
+      "source_ref": "665916ab390cac8e0f0ac192c6fe7ddc745f441e",
+      "source_path": ".",
+      "path": "history/v1.3-initial",
+      "manifest_assets": 64,
+      "description": "首次建库上传，含建库文档、资产目录和校验器",
+      "status": "historical_only"
+    },
+    {
+      "source_ref": "4d4554a41b4bc89a7739b2c570b43a8b987b2598",
+      "source_path": ".",
+      "path": "history/v1.4.1",
+      "manifest_assets": 76,
+      "description": "v1.4.1 固定登记后的完整根目录知识库",
+      "status": "historical_only"
+    },
+    {
+      "source_ref": "09803b0759128c8847471fd0635353652066a38c",
+      "source_path": "releases/2.2.0/assets/kb-snapshot/",
+      "path": "history/v2.2.0/assets/kb-snapshot",
+      "manifest_assets": 104,
+      "description": "v2.2.0 历史选题重构及其复核记录",
+      "status": "historical_only"
+    },
+    {
+      "source_ref": "0917c3c4c46ae08e4cdaf9806fb2729b20089549",
+      "source_path": "releases/2.3.0/assets/kb-snapshot/",
+      "path": "history/v2.3.0/assets/kb-snapshot",
+      "manifest_assets": 110,
+      "description": "移除前的完整 v2.3.0 快照",
+      "status": "historical_only"
+    }
+  ],
+  "counts": {
+    "source_records": 13,
+    "imported_records": 1005,
+    "import_mapping_records": 805,
+    "mapping_by_destination": {
+      "quarantine": 546,
+      "candidate": 259
+    },
+    "illustration_catalogue_records": 73,
+    "later_raw_originals": 6
+  },
+  "historical_intake_originals": [
+    {
+      "filename": "抖音完整运营流程图.md",
+      "expected_sha256": "4080abd6a4b46e7606437ac122685dc0cdce956c3528085e15fc237973b964fd",
+      "status": "original_sha256_matched",
+      "paths": [
+        "history/v2.3.0/assets/kb-snapshot/sources/抖音完整运营流程图.md"
+      ],
+      "detail": "按历史登记 SHA-256 命中"
+    },
+    {
+      "filename": "人性类型_选题_爆款公式手册_v1.0.md",
+      "expected_sha256": "384172951a5e6f4ee8fdfba66de0d1dc9581d8af72bed5b478a1e26d3a5d3eb2",
+      "status": "original_sha256_matched",
+      "paths": [
+        "history/v2.3.0/assets/kb-snapshot/sources/人性类型_选题_爆款公式手册_v1.0.md"
+      ],
+      "detail": "按历史登记 SHA-256 命中"
+    },
+    {
+      "filename": "视频号独立资产库_v1.xlsx",
+      "expected_sha256": "dcaecd32246225701b992070d9695710a1257b38de16d8a980d2206025d20a09",
+      "status": "original_not_located",
+      "paths": [],
+      "detail": "sources/imported-records.jsonl（按 source_file、source_sheet、source_row 筛选）"
+    },
+    {
+      "filename": "口播稿引擎_知识库与模板_完整打包(1).zip",
+      "expected_sha256": "a85a824ac15c97fdc2e22c6177d8be38cb7b68bca7e571bd8b8bb01e890307a8",
+      "status": "original_not_located",
+      "paths": [],
+      "detail": "sources/imported-records.jsonl（旧包记录保留来源）"
+    },
+    {
+      "filename": "06 输出表格样式（示例模版）.xlsx",
+      "expected_sha256": "42b3d6bf0bc771b30bd3966b089695dc2a309f76f2b009a6f58bb6220857a936",
+      "status": "original_not_located",
+      "paths": [],
+      "detail": "sources/approved/examples-v4.xlsx 是另一份获准样表"
+    },
+    {
+      "filename": "抖音与短视频-双平台核心逻辑与推荐机制(1).pdf",
+      "expected_sha256": "f0916d78680035d4007a9971a01cbe413009736d2123bd0d9e1c20ad97ba57b9",
+      "status": "original_not_located",
+      "paths": [],
+      "detail": "sources/platform-guide-pdf-extracted.txt"
+    },
+    {
+      "filename": "小红书完整运营流程图.md",
+      "expected_sha256": "98722ecbabbb0119b61a7d6adcb807a98bec837ec3392e2292050cbe3c0368c0",
+      "status": "original_sha256_matched",
+      "paths": [
+        "history/v2.3.0/assets/kb-snapshot/sources/小红书完整运营流程图.md"
+      ],
+      "detail": "按历史登记 SHA-256 命中"
+    },
+    {
+      "filename": "视频号完整运营流程图.md",
+      "expected_sha256": "6ef16924aeaca2cfc7f4780c03150675e6fbab30d3c1bbf292af5fbeda11090c",
+      "status": "original_sha256_matched",
+      "paths": [
+        "history/v2.3.0/assets/kb-snapshot/sources/视频号完整运营流程图.md"
+      ],
+      "detail": "按历史登记 SHA-256 命中"
+    },
+    {
+      "filename": "小红书独立资产库_v1.xlsx",
+      "expected_sha256": "c26859dee3cba66ae9e6e3888742fad4adb9cf07f307928f4b4324a9182be0e8",
+      "status": "original_not_located",
+      "paths": [],
+      "detail": "sources/imported-records.jsonl（按 source_file、source_sheet、source_row 筛选）"
+    },
+    {
+      "filename": "xhs_ai_title_formula_knowledge_v2.txt",
+      "expected_sha256": "585c3cb3e9c59bb1b77022b3c1cb685019b9d5b778fd02e5a00ff8cc75bd58ee",
+      "status": "original_sha256_matched",
+      "paths": [
+        "history/v2.3.0/assets/kb-snapshot/sources/xhs_ai_title_formula_knowledge_v2(1).txt",
+        "history/v2.3.0/assets/kb-snapshot/sources/xhs_ai_title_formula_knowledge_v2.txt"
+      ],
+      "detail": "按历史登记 SHA-256 命中"
+    },
+    {
+      "filename": "1118插画赛道口播_规范和方法库(1).docx",
+      "expected_sha256": "4796123344e0275d07150c4093d21d7f934a42ea04cd66f9766d4543f471d439",
+      "status": "original_sha256_matched",
+      "paths": [
+        "history/v2.3.0/originals/1118插画赛道口播_规范和方法库(1).docx"
+      ],
+      "detail": "与 v2.3.0 来源审计哈希一致"
+    },
+    {
+      "filename": "v2.3.0 插画选题/案例审计引用的工作簿",
+      "expected_sha256": "d437557e40a890b5e03633b54930204151406303b304ae58e7a99b3e60970a7c",
+      "status": "original_not_located",
+      "paths": [],
+      "detail": "保留 v2.3.0 案例表、全量引用和来源审计；同时保留后来版本的可验证工作簿"
+    }
+  ],
+  "later_original_source_manifest": "history/v3.1.0/standards/20261118/source-manifest.json",
+  "corpus_scope": "historical_only",
+  "source_removal_commit": "c57d771ab85eff0ca0bb7afa0248c5d9ce53cd4e"
+}
