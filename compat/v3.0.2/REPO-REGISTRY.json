@@ -7,7 +7,7 @@
   "version": "3.0.0",
   "base_path": "compat/v3.0.2/assets/kb-snapshot/",
   "manifest_path": "compat/v3.0.2/assets/kb-snapshot/KB-MANIFEST.json",
-  "manifest_sha256": "4730d19c0b6559eb6c836014ae407606c7744e79be79327ac8bc0fb638fc7e",
+  "manifest_sha256": "4730d19c0b6559eb6c836014ae407606c7744e79be79327ac8bc0fd0b638fc7e",
   "engine_path": "releases/3.0.2/",
   "engine_repository": "wakazhangjiahuang/spoken-script-engine",
   "engine_ref": "5634c250fe9a838d85d59bd715bb5045ff06eb19",
