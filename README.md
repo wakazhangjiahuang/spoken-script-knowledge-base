@@ -1,22 +1,17 @@
 # 仨藏口播知识库
 
-本仓库是口播稿引擎的私有知识存储。根目录登记 `KNOWLEDGE-REGISTRY.json` 固定知识快照提交与 manifest SHA-256。 `assets/` 是可检索分片，`originals/` 保存当前六件原件，`archive/` 保存历代版本及 WorkBuddy 原读取协议。当前业务适配先查 AI 视频、插画与三平台规则。通用资产供其他赛道按各自客户任务与证据使用。
+## 当前生效资料
 
-| 资料 | 用途 |
-| --- | --- |
-| AI 视频指导书、插画商业化指导书 | 依业务模式读取领域指导，待确认章节仅参考 |
-| 18 篇插画标准稿与 108 个拍摄段、A01、六条 AI 视频样稿 | 用于编辑校准和候选机制 |
-| 插画选题工作台 | 按目标受众、采购任务、证据与选题类型查找 |
-| 三平台披露、创作假设、三条高表现候选 | 判断官方可引用范围和当前可验证的编辑假设 |
-| GitHub 项目研究 | 参考诊断方法、验证字段与 MCP 接口 |
-| 历史 Git 及 WorkBuddy 包 | 精确恢复与比较。历史样例须显式请求 |
+| 适配器 | 指导书 | 选题工作台 |
+| --- | --- | --- |
+| AI 视频 `ai-video` | [指导书](originals/ai-video-guide.docx) | [选题工作台](originals/ai-video-topic-workbench.xlsx) |
+| 商业插画 `commercial-illustration` | [指导书](originals/illustration-guide.docx) | [选题工作台](originals/illustration-topic-workbench.xlsx) |
+| 温泉 `longshouqiao_starry_hot_spring` | [长寿桥指导书](originals/longshouqiao-hot-spring-guide.docx) | [长寿桥选题工作台](originals/longshouqiao-hot-spring-topic-workbench.xlsx) |
 
-当前三条高表现候选的来源分别为行业报道、采访或运营方自报。核证状态随条目返回。真实爆款记录需要可定位作品、可审计指标口径、观测窗口和相对基线。
+温泉赛道使用一个长寿桥适配器。项目证据和历史样稿按 `LSQ-001` 授权检索。项目台账的待核条目不支持对外经营承诺。工作台为选题依据，客户、成交、发布和履约事实须回原件。
 
-## 读取
+## Skill 与插件检索
 
-GitHub MCP 先核对仓库可见性，再读取根登记和固定 SHA 的 manifest、分片。需要按条件搜索时，调用口播稿引擎的 `knowledge-mcp/` 中的只读 stdio 服务。A/B 使用同一个登记版本。升级时先提交资产和 manifest，再在第二个提交注册快照。另有旧 WorkBuddy 本地重连说明见 [WORKBUDDY.md](WORKBUDDY.md)。
+3.8.0 从 [V3 登记入口](registries/2026-11-27.1/KNOWLEDGE-REGISTRY.json) 读取当前快照 2026-11-28.1。资产 SHA、适配器与分片见 [Manifest](registries/2026-11-28.1/KB-MANIFEST.json)。分别固定登记提交、资产提交和 Manifest 摘要，A/B 继承同一快照。按适配器检索现行资料，通用方法另查 `shared`。命中条目按原始文档章节或工作表行号引用。
 
-## 历史建库与录入资料
-
-[查看首次建库、历版目录、逐条录入和原件恢复核对](history/README.md)。
+旧指导书、旧工作台与旧索引记录归档。历史条目需显式使用 `historical_only` 或 `include_history`。AI 视频与插画标杆稿保留原来的样本状态。WorkBuddy 旧入口固定在其兼容快照，说明见 [WORKBUDDY.md](WORKBUDDY.md)。往期导入记录见 [history/README.md](history/README.md)。
