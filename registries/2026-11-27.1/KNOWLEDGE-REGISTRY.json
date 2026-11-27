@@ -3,9 +3,9 @@
   "repository": "wakazhangjiahuang/spoken-script-knowledge-base",
   "repository_id": "1471932777",
   "visibility_required": "private",
-  "version": "2026-11-27.1",
-  "asset_ref": "ee0ae944eaea6a3d14a56cc05adcffe86d856dcf",
-  "manifest_path": "registries/2026-11-27.1/KB-MANIFEST.json",
-  "manifest_sha256": "610b6afe37fcbcb15fdd3373fe1d088d35a8406b8bc72c67d47b3a14d349603c",
+  "version": "2026-11-28.1",
+  "asset_ref": "14c2e50c1621096bedef28ddad73d577cc4e576a",
+  "manifest_path": "registries/2026-11-28.1/KB-MANIFEST.json",
+  "manifest_sha256": "f95b0cecf941074053e38164aa6d3852890aa248c1289b02ddf07472aecc3d02",
   "legacy_workbuddy_config": "COMPAT-WORKBUDDY.json"
 }
