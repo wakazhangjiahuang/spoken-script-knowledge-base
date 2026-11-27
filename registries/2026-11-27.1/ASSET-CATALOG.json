@@ -1,0 +1,4689 @@
+{
+  "schema_version": 1,
+  "version": "2026-11-27.1",
+  "records": {
+    "A01-01": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "benchmark_reference_only",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-a01-v5-01.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "仨藏AI视频-标杆70分样稿V5.0(1)(3).md",
+        "path": "originals/ai-video-a01-v5.md",
+        "sha256": "0addececd9874fc6fd0189d300ea9fd20519533694d4003261d16fb7143ba91f",
+        "locator": "仨藏AI视频｜标杆样稿与营销表达方法论 V5.0"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "A01-02": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "benchmark_reference_only",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-a01-v5-01.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "仨藏AI视频-标杆70分样稿V5.0(1)(3).md",
+        "path": "originals/ai-video-a01-v5.md",
+        "sha256": "0addececd9874fc6fd0189d300ea9fd20519533694d4003261d16fb7143ba91f",
+        "locator": "第一部分｜A01原始标杆样稿"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "A01-03": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "benchmark_reference_only",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-a01-v5-01.jsonl",
+      "line": 3,
+      "source": {
+        "filename": "仨藏AI视频-标杆70分样稿V5.0(1)(3).md",
+        "path": "originals/ai-video-a01-v5.md",
+        "sha256": "0addececd9874fc6fd0189d300ea9fd20519533694d4003261d16fb7143ba91f",
+        "locator": "第二部分｜逐字段深度分析"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "A01-04": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "benchmark_reference_only",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-a01-v5-02.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "仨藏AI视频-标杆70分样稿V5.0(1)(3).md",
+        "path": "originals/ai-video-a01-v5.md",
+        "sha256": "0addececd9874fc6fd0189d300ea9fd20519533694d4003261d16fb7143ba91f",
+        "locator": "第三部分｜A01的营销心理方法论"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "A01-05": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "benchmark_reference_only",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-a01-v5-02.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "仨藏AI视频-标杆70分样稿V5.0(1)(3).md",
+        "path": "originals/ai-video-a01-v5.md",
+        "sha256": "0addececd9874fc6fd0189d300ea9fd20519533694d4003261d16fb7143ba91f",
+        "locator": "第四部分｜A01标准表达结构与候选样稿"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "A01-06": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "benchmark_reference_only",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-a01-v5-02.jsonl",
+      "line": 3,
+      "source": {
+        "filename": "仨藏AI视频-标杆70分样稿V5.0(1)(3).md",
+        "path": "originals/ai-video-a01-v5.md",
+        "sha256": "0addececd9874fc6fd0189d300ea9fd20519533694d4003261d16fb7143ba91f",
+        "locator": "第五部分｜三平台表达与真实证据"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "A01-07": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "benchmark_reference_only",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-a01-v5-02.jsonl",
+      "line": 4,
+      "source": {
+        "filename": "仨藏AI视频-标杆70分样稿V5.0(1)(3).md",
+        "path": "originals/ai-video-a01-v5.md",
+        "sha256": "0addececd9874fc6fd0189d300ea9fd20519533694d4003261d16fb7143ba91f",
+        "locator": "第六部分｜标杆方法论：从A01提炼可迁移的判断能力"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "A01-08": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "benchmark_reference_only",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-a01-v5-03.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "仨藏AI视频-标杆70分样稿V5.0(1)(3).md",
+        "path": "originals/ai-video-a01-v5.md",
+        "sha256": "0addececd9874fc6fd0189d300ea9fd20519533694d4003261d16fb7143ba91f",
+        "locator": "第七部分｜Skill使用契约、质量门禁与独立验证"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "A01-09": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "benchmark_reference_only",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-a01-v5-03.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "仨藏AI视频-标杆70分样稿V5.0(1)(3).md",
+        "path": "originals/ai-video-a01-v5.md",
+        "sha256": "0addececd9874fc6fd0189d300ea9fd20519533694d4003261d16fb7143ba91f",
+        "locator": "第八部分｜Skill回归测试与知识资产治理"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "ai-video-guide-01": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-guide-01.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "AI视频指导书(9).docx",
+        "path": "originals/ai-video-guide.docx",
+        "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802",
+        "locator": "开头"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "ai-video-guide-02": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-guide-01.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "AI视频指导书(9).docx",
+        "path": "originals/ai-video-guide.docx",
+        "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802",
+        "locator": "正文块 5｜01｜文件定位与使用原则"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "ai-video-guide-03": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-guide-01.jsonl",
+      "line": 3,
+      "source": {
+        "filename": "AI视频指导书(9).docx",
+        "path": "originals/ai-video-guide.docx",
+        "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802",
+        "locator": "正文块 16｜02｜统一业务定位：先交付用户结果，再解释技术"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "ai-video-guide-04": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-guide-01.jsonl",
+      "line": 4,
+      "source": {
+        "filename": "AI视频指导书(9).docx",
+        "path": "originals/ai-video-guide.docx",
+        "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802",
+        "locator": "正文块 28｜03｜三平台内容任务与九条标准样例"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "ai-video-guide-05": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-guide-01.jsonl",
+      "line": 5,
+      "source": {
+        "filename": "AI视频指导书(9).docx",
+        "path": "originals/ai-video-guide.docx",
+        "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802",
+        "locator": "正文块 38｜04｜口播内容标准：标题、开场、故事、兑现与转化"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "ai-video-guide-06": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-guide-01.jsonl",
+      "line": 6,
+      "source": {
+        "filename": "AI视频指导书(9).docx",
+        "path": "originals/ai-video-guide.docx",
+        "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802",
+        "locator": "正文块 54｜05｜从任务输入到成片交付的标准流程"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "ai-video-guide-07": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-guide-01.jsonl",
+      "line": 7,
+      "source": {
+        "filename": "AI视频指导书(9).docx",
+        "path": "originals/ai-video-guide.docx",
+        "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802",
+        "locator": "正文块 63｜06｜04 真人拍摄执行卡：必须能让拍摄人员照着拍"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "ai-video-guide-08": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-guide-01.jsonl",
+      "line": 8,
+      "source": {
+        "filename": "AI视频指导书(9).docx",
+        "path": "originals/ai-video-guide.docx",
+        "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802",
+        "locator": "正文块 79｜07｜05 AI数字人口播执行卡：让H3知道每一镜如何生成"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "ai-video-guide-09": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-guide-01.jsonl",
+      "line": 9,
+      "source": {
+        "filename": "AI视频指导书(9).docx",
+        "path": "originals/ai-video-guide.docx",
+        "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802",
+        "locator": "正文块 96｜08｜Selection与素材资产标准：从“选了什么”改为“每个素材负责什么”"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "ai-video-guide-10": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-guide-02.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "AI视频指导书(9).docx",
+        "path": "originals/ai-video-guide.docx",
+        "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802",
+        "locator": "正文块 109｜09｜三种交付模式：按任务选择，不强制每次二合一"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "ai-video-guide-11": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-guide-02.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "AI视频指导书(9).docx",
+        "path": "originals/ai-video-guide.docx",
+        "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802",
+        "locator": "正文块 123｜10｜标准样例：把字段写到可以直接执行"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "ai-video-guide-12": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-guide-02.jsonl",
+      "line": 3,
+      "source": {
+        "filename": "AI视频指导书(9).docx",
+        "path": "originals/ai-video-guide.docx",
+        "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802",
+        "locator": "正文块 139｜11｜已提供视频样例：作为资产库参考，不作为单一风格模板"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "ai-video-guide-13": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-guide-02.jsonl",
+      "line": 4,
+      "source": {
+        "filename": "AI视频指导书(9).docx",
+        "path": "originals/ai-video-guide.docx",
+        "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802",
+        "locator": "正文块 144｜12｜标准资产库：让Skill复用已验收样例，而不是每次从零猜"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "ai-video-guide-14": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-guide-02.jsonl",
+      "line": 5,
+      "source": {
+        "filename": "AI视频指导书(9).docx",
+        "path": "originals/ai-video-guide.docx",
+        "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802",
+        "locator": "正文块 162｜13｜团队协作与Skill升级建议（待确认后执行）"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "ai-video-guide-15": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-guide-02.jsonl",
+      "line": 6,
+      "source": {
+        "filename": "AI视频指导书(9).docx",
+        "path": "originals/ai-video-guide.docx",
+        "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802",
+        "locator": "正文块 188｜14｜本轮已明确的校正项与待确认事项"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "SIX-EDITORIAL-0": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-six-samples-01.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "仨藏_AI视频营销表达方法论与六条60分合格样稿(1)(3).md",
+        "path": "originals/ai-video-six-samples.md",
+        "sha256": "8e44a1de96aa496eb313bb1ed7fbd8d2e71485edf6c6e66eb42938a8b0888fcd",
+        "locator": "仨藏｜AI视频营销表达方法论与六条标准样稿"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "S01": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "candidate_not_performance_verified",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-six-samples-01.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "仨藏_AI视频营销表达方法论与六条60分合格样稿(1)(3).md",
+        "path": "originals/ai-video-six-samples.md",
+        "sha256": "8e44a1de96aa496eb313bb1ed7fbd8d2e71485edf6c6e66eb42938a8b0888fcd",
+        "locator": "01｜直播回放二次开发"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "S02": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "candidate_not_performance_verified",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-six-samples-01.jsonl",
+      "line": 3,
+      "source": {
+        "filename": "仨藏_AI视频营销表达方法论与六条60分合格样稿(1)(3).md",
+        "path": "originals/ai-video-six-samples.md",
+        "sha256": "8e44a1de96aa496eb313bb1ed7fbd8d2e71485edf6c6e66eb42938a8b0888fcd",
+        "locator": "02｜行业论坛与专家内容再开发"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "S03": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "candidate_not_performance_verified",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-six-samples-01.jsonl",
+      "line": 4,
+      "source": {
+        "filename": "仨藏_AI视频营销表达方法论与六条60分合格样稿(1)(3).md",
+        "path": "originals/ai-video-six-samples.md",
+        "sha256": "8e44a1de96aa496eb313bb1ed7fbd8d2e71485edf6c6e66eb42938a8b0888fcd",
+        "locator": "03｜专业服务的客户理解视频"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "S04": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "candidate_not_performance_verified",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-six-samples-01.jsonl",
+      "line": 5,
+      "source": {
+        "filename": "仨藏_AI视频营销表达方法论与六条60分合格样稿(1)(3).md",
+        "path": "originals/ai-video-six-samples.md",
+        "sha256": "8e44a1de96aa496eb313bb1ed7fbd8d2e71485edf6c6e66eb42938a8b0888fcd",
+        "locator": "04｜企业客服FAQ数字人视频"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "S05": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "candidate_not_performance_verified",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-six-samples-01.jsonl",
+      "line": 6,
+      "source": {
+        "filename": "仨藏_AI视频营销表达方法论与六条60分合格样稿(1)(3).md",
+        "path": "originals/ai-video-six-samples.md",
+        "sha256": "8e44a1de96aa496eb313bb1ed7fbd8d2e71485edf6c6e66eb42938a8b0888fcd",
+        "locator": "05｜产品参数转选购与使用讲解视频"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "S06": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "candidate_not_performance_verified",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-six-samples-02.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "仨藏_AI视频营销表达方法论与六条60分合格样稿(1)(3).md",
+        "path": "originals/ai-video-six-samples.md",
+        "sha256": "8e44a1de96aa496eb313bb1ed7fbd8d2e71485edf6c6e66eb42938a8b0888fcd",
+        "locator": "06｜专家经验转岗位培训视频"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "SIX-EDITORIAL-7": {
+      "domain": "ai_video",
+      "platform": "shared",
+      "kind": "sample",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "ai-video",
+      "shard": "assets/ai-video-six-samples-02.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "仨藏_AI视频营销表达方法论与六条60分合格样稿(1)(3).md",
+        "path": "originals/ai-video-six-samples.md",
+        "sha256": "8e44a1de96aa496eb313bb1ed7fbd8d2e71485edf6c6e66eb42938a8b0888fcd",
+        "locator": "5. 六条案例的业务差异与防止同质化"
+      },
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "公司视频",
+        "短视频产能",
+        "AI剪辑",
+        "数字人口播"
+      ]
+    },
+    "HIST-xiaohongshu-XHS:WORKED:01": {
+      "domain": "shared",
+      "platform": "xiaohongshu",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-01.jsonl",
+      "line": 1,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/xiaohongshu/worked-examples.jsonl:1",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-xiaohongshu-XHS:WORKED:02": {
+      "domain": "shared",
+      "platform": "xiaohongshu",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-01.jsonl",
+      "line": 2,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/xiaohongshu/worked-examples.jsonl:2",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-xiaohongshu-APPROVED:XHS-01": {
+      "domain": "shared",
+      "platform": "xiaohongshu",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-01.jsonl",
+      "line": 3,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/xiaohongshu/approved-examples.jsonl:1",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-xiaohongshu-APPROVED:XHS-02": {
+      "domain": "shared",
+      "platform": "xiaohongshu",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-01.jsonl",
+      "line": 4,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/xiaohongshu/approved-examples.jsonl:2",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-xiaohongshu-APPROVED:XHS-03": {
+      "domain": "shared",
+      "platform": "xiaohongshu",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-01.jsonl",
+      "line": 5,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/xiaohongshu/approved-examples.jsonl:3",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-xiaohongshu-APPROVED:XHS-04": {
+      "domain": "shared",
+      "platform": "xiaohongshu",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-01.jsonl",
+      "line": 6,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/xiaohongshu/approved-examples.jsonl:4",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-xiaohongshu-APPROVED:XHS-05": {
+      "domain": "shared",
+      "platform": "xiaohongshu",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-01.jsonl",
+      "line": 7,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/xiaohongshu/approved-examples.jsonl:5",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-xiaohongshu-APPROVED:XHS-06": {
+      "domain": "shared",
+      "platform": "xiaohongshu",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-01.jsonl",
+      "line": 8,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/xiaohongshu/approved-examples.jsonl:6",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-douyin-DY:WORKED:01": {
+      "domain": "shared",
+      "platform": "douyin",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-01.jsonl",
+      "line": 9,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/douyin/worked-examples.jsonl:1",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-douyin-DY:WORKED:02": {
+      "domain": "shared",
+      "platform": "douyin",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-01.jsonl",
+      "line": 10,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/douyin/worked-examples.jsonl:2",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-douyin-APPROVED:DY-01": {
+      "domain": "shared",
+      "platform": "douyin",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-01.jsonl",
+      "line": 11,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/douyin/approved-examples.jsonl:1",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-douyin-APPROVED:DY-02": {
+      "domain": "shared",
+      "platform": "douyin",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-02.jsonl",
+      "line": 1,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/douyin/approved-examples.jsonl:2",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-douyin-APPROVED:DY-03": {
+      "domain": "shared",
+      "platform": "douyin",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-02.jsonl",
+      "line": 2,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/douyin/approved-examples.jsonl:3",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-douyin-APPROVED:DY-04": {
+      "domain": "shared",
+      "platform": "douyin",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-02.jsonl",
+      "line": 3,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/douyin/approved-examples.jsonl:4",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-douyin-APPROVED:DY-05": {
+      "domain": "shared",
+      "platform": "douyin",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-02.jsonl",
+      "line": 4,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/douyin/approved-examples.jsonl:5",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-douyin-APPROVED:DY-06": {
+      "domain": "shared",
+      "platform": "douyin",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-02.jsonl",
+      "line": 5,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/douyin/approved-examples.jsonl:6",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-channels-WX:WORKED:01": {
+      "domain": "shared",
+      "platform": "channels",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-02.jsonl",
+      "line": 6,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/channels/worked-examples.jsonl:1",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-channels-WX:WORKED:02": {
+      "domain": "shared",
+      "platform": "channels",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-02.jsonl",
+      "line": 7,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/channels/worked-examples.jsonl:2",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-channels-APPROVED:WX-01": {
+      "domain": "shared",
+      "platform": "channels",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-02.jsonl",
+      "line": 8,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/channels/approved-examples.jsonl:1",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-channels-APPROVED:WX-02": {
+      "domain": "shared",
+      "platform": "channels",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-02.jsonl",
+      "line": 9,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/channels/approved-examples.jsonl:2",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-channels-APPROVED:WX-03": {
+      "domain": "shared",
+      "platform": "channels",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-02.jsonl",
+      "line": 10,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/channels/approved-examples.jsonl:3",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-channels-APPROVED:WX-04": {
+      "domain": "shared",
+      "platform": "channels",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-03.jsonl",
+      "line": 1,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/channels/approved-examples.jsonl:4",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-channels-APPROVED:WX-05": {
+      "domain": "shared",
+      "platform": "channels",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-03.jsonl",
+      "line": 2,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/channels/approved-examples.jsonl:5",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "HIST-channels-APPROVED:WX-06": {
+      "domain": "shared",
+      "platform": "channels",
+      "kind": "archive",
+      "status": "historical_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/history-03.jsonl",
+      "line": 3,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": [],
+        "locator": "platforms/channels/approved-examples.jsonl:6",
+        "archive": "archive/github-v2.3.0.zip"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "XHS-AC01": {
+      "domain": "illustration",
+      "platform": "xiaohongshu",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-01.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "01_小红书6稿!A2:Q2；04_拍摄执行卡!A2:H7"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "XHS-AC02": {
+      "domain": "illustration",
+      "platform": "xiaohongshu",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-01.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "01_小红书6稿!A3:Q3；04_拍摄执行卡!A8:H13"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "XHS-AC04": {
+      "domain": "illustration",
+      "platform": "xiaohongshu",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-01.jsonl",
+      "line": 3,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "01_小红书6稿!A4:Q4；04_拍摄执行卡!A14:H19"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "XHS-AC05": {
+      "domain": "illustration",
+      "platform": "xiaohongshu",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-02.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "01_小红书6稿!A5:Q5；04_拍摄执行卡!A20:H25"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "XHS-AC07": {
+      "domain": "illustration",
+      "platform": "xiaohongshu",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-02.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "01_小红书6稿!A6:Q6；04_拍摄执行卡!A26:H31"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "XHS-AC09": {
+      "domain": "illustration",
+      "platform": "xiaohongshu",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-02.jsonl",
+      "line": 3,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "01_小红书6稿!A7:Q7；04_拍摄执行卡!A32:H37"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "DY-AC01": {
+      "domain": "illustration",
+      "platform": "douyin",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-03.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "02_抖音6稿!A2:Q2；04_拍摄执行卡!A38:H43"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "DY-AC03": {
+      "domain": "illustration",
+      "platform": "douyin",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-03.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "02_抖音6稿!A3:Q3；04_拍摄执行卡!A44:H49"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "DY-AC04": {
+      "domain": "illustration",
+      "platform": "douyin",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-03.jsonl",
+      "line": 3,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "02_抖音6稿!A4:Q4；04_拍摄执行卡!A50:H55"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "DY-AC06": {
+      "domain": "illustration",
+      "platform": "douyin",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-04.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "02_抖音6稿!A5:Q5；04_拍摄执行卡!A56:H61"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "DY-AC08": {
+      "domain": "illustration",
+      "platform": "douyin",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-04.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "02_抖音6稿!A6:Q6；04_拍摄执行卡!A62:H67"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "DY-AC09": {
+      "domain": "illustration",
+      "platform": "douyin",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-04.jsonl",
+      "line": 3,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "02_抖音6稿!A7:Q7；04_拍摄执行卡!A68:H73"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "WX-AC02": {
+      "domain": "illustration",
+      "platform": "channels",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-05.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "03_视频号6稿!A2:Q2；04_拍摄执行卡!A74:H79"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "WX-AC03": {
+      "domain": "illustration",
+      "platform": "channels",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-05.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "03_视频号6稿!A3:Q3；04_拍摄执行卡!A80:H85"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "WX-AC05": {
+      "domain": "illustration",
+      "platform": "channels",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-05.jsonl",
+      "line": 3,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "03_视频号6稿!A4:Q4；04_拍摄执行卡!A86:H91"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "WX-AC06": {
+      "domain": "illustration",
+      "platform": "channels",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-06.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "03_视频号6稿!A5:Q5；04_拍摄执行卡!A92:H97"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "WX-AC07": {
+      "domain": "illustration",
+      "platform": "channels",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-06.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "03_视频号6稿!A6:Q6；04_拍摄执行卡!A98:H103"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "WX-AC08": {
+      "domain": "illustration",
+      "platform": "channels",
+      "kind": "sample",
+      "status": "editorial_reference",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-editorial-examples-06.jsonl",
+      "line": 3,
+      "source": {
+        "filename": "18插画口播稿（标准样例）(2).xlsx",
+        "path": "originals/illustration-editorial-examples.xlsx",
+        "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e",
+        "locator": "03_视频号6稿!A7:Q7；04_拍摄执行卡!A104:H109"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-01": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-01.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "开头"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-02": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-01.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 7｜02｜用户提供的完整标准案例｜原文逐字保留"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-03": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-01.jsonl",
+      "line": 3,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 23｜03｜标准案例为什么成立｜只提炼规律，不改案例"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-04": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-01.jsonl",
+      "line": 4,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 30｜04｜为什么“知道什么是好”，仍然会交付错误"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-05": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-01.jsonl",
+      "line": 5,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 33｜05｜固定参数与动态变量"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-06": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-01.jsonl",
+      "line": 6,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 36｜06｜目标客户与商业内容方向"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-07": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-01.jsonl",
+      "line": 7,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 43｜07｜插画赛道 Expression Contract｜先形成契约，再写稿"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-08": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-01.jsonl",
+      "line": 8,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 47｜08｜内容入口竞争与三平台表达"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-09": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-01.jsonl",
+      "line": 9,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 51｜09｜口播字段契约｜锁定四字段之外才允许编辑"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-10": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-01.jsonl",
+      "line": 10,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 55｜10｜正文如何兑现：从插画细节走到客户可用的判断"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-11": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-01.jsonl",
+      "line": 11,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 59｜11｜事实、来源、权利与发布门禁"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-12": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-01.jsonl",
+      "line": 12,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 64｜12｜04真人拍摄执行卡与05 AI数字人口播执行卡"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-13": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-02.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 75｜13｜质量门禁与逐稿验收"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-14": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-02.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 82｜14｜Jev/Laya式内部决策机制"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-15": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-02.jsonl",
+      "line": 3,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 85｜15｜理解—执行—验收主流程"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-16": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-02.jsonl",
+      "line": 4,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 89｜16｜配套工作簿六个子表的数据契约"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-17": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-02.jsonl",
+      "line": 5,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 92｜17｜本版修复范围与未完成项"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "illustration-guide-18": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "guidance",
+      "status": "current_guidance",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-guide-02.jsonl",
+      "line": 6,
+      "source": {
+        "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+        "path": "originals/illustration-guide.docx",
+        "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+        "locator": "正文块 99｜附录｜18篇稿件与案例族映射"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-01-01": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-01.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "0_账号定位!第1–15行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-01-02": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-01.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "0_账号定位!第16–28行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-01-03": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-01.jsonl",
+      "line": 3,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "0_账号定位!第29–29行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-02-01": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-01.jsonl",
+      "line": 4,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "01_目标受众清单!第1–13行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-02-02": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-01.jsonl",
+      "line": 5,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "01_目标受众清单!第14–16行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-03-01": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-01.jsonl",
+      "line": 6,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "02_B端客户类型库!第1–13行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-03-02": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-02.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "02_B端客户类型库!第14–25行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-03-03": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-02.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "02_B端客户类型库!第26–37行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-03-04": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-02.jsonl",
+      "line": 3,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "02_B端客户类型库!第38–46行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-04-01": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-02.jsonl",
+      "line": 4,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "03_一级选题类型库!第1–13行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-04-02": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-02.jsonl",
+      "line": 5,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "03_一级选题类型库!第14–25行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-04-03": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-02.jsonl",
+      "line": 6,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "03_一级选题类型库!第26–28行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-05-01": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-03.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "04_受众选题映射!第1–13行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-05-02": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-03.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "04_受众选题映射!第14–25行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-05-03": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-03.jsonl",
+      "line": 3,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "04_受众选题映射!第26–37行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-05-04": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-03.jsonl",
+      "line": 4,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "04_受众选题映射!第38–49行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-05-05": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-03.jsonl",
+      "line": 5,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "04_受众选题映射!第50–58行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-06-01": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-03.jsonl",
+      "line": 6,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "05_质量验收与评分!第1–13行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-06-02": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-03.jsonl",
+      "line": 7,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "05_质量验收与评分!第16–27行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-06-03": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-03.jsonl",
+      "line": 8,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "05_质量验收与评分!第28–41行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-06-04": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-03.jsonl",
+      "line": 9,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "05_质量验收与评分!第42–53行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-07-01": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-04.jsonl",
+      "line": 1,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "06_Prompt变量!第1–13行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "ILL-TOPIC-07-02": {
+      "domain": "illustration",
+      "platform": "shared",
+      "kind": "topic",
+      "status": "reference_only",
+      "layer": "L2",
+      "adapter_id": "commercial-illustration",
+      "shard": "assets/illustration-topic-workbench-04.jsonl",
+      "line": 2,
+      "source": {
+        "filename": "插画赛道选题工作台清单(1).xlsx",
+        "path": "originals/illustration-topic-workbench.xlsx",
+        "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+        "locator": "06_Prompt变量!第14–38行"
+      },
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "business_models": [
+        "B2B"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ]
+    },
+    "RULE-XHS-01": {
+      "domain": "shared",
+      "platform": "xiaohongshu",
+      "kind": "platform_rule",
+      "status": "official_source",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 1,
+      "source": {
+        "urls": [
+          "https://www.cac.gov.cn/2025-05/22/c_1749536203490537.htm",
+          "https://job.xiaohongshu.com/campus/position/21693",
+          "https://job.xiaohongshu.com/campus/position?positionName=27"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "RULE-DY-01": {
+      "domain": "shared",
+      "platform": "douyin",
+      "kind": "platform_rule",
+      "status": "official_source",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 2,
+      "source": {
+        "urls": [
+          "https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/douyin_agreement/70c3d13a-73cf-403a-8ecf-a16f70887c21.html?hide_nav_bar=1",
+          "https://trust.douyin.com/article/15381?channel=transparency&enter_from=channel_page"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "RULE-WX-01": {
+      "domain": "shared",
+      "platform": "channels",
+      "kind": "platform_rule",
+      "status": "official_source",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 3,
+      "source": {
+        "urls": [
+          "https://www.cac.gov.cn/2025-05/22/c_1749536203490537.htm",
+          "https://mp.weixin.qq.com/s/ANFSKXeED9jdZmWch-dpzQ"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "TEST-XHS-01": {
+      "domain": "shared",
+      "platform": "xiaohongshu",
+      "kind": "platform_hypothesis",
+      "status": "working_hypothesis",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 4,
+      "source": {
+        "urls": [
+          "https://www.cac.gov.cn/2025-05/22/c_1749536203490537.htm",
+          "https://pgy.xiaohongshu.com/faq"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "TEST-DY-01": {
+      "domain": "shared",
+      "platform": "douyin",
+      "kind": "platform_hypothesis",
+      "status": "working_hypothesis",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 5,
+      "source": {
+        "urls": [
+          "https://trust.douyin.com/article/15381?channel=transparency&enter_from=channel_page"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "TEST-WX-01": {
+      "domain": "shared",
+      "platform": "channels",
+      "kind": "platform_hypothesis",
+      "status": "working_hypothesis",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 6,
+      "source": {
+        "urls": [
+          "https://www.cac.gov.cn/2025-05/22/c_1749536203490537.htm"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "RULE-SOURCE-01": {
+      "domain": "shared",
+      "platform": "shared",
+      "kind": "method",
+      "status": "current_guidance",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 7,
+      "source": {
+        "urls": [
+          "https://www.cac.gov.cn/2025-05/22/c_1749536203490537.htm",
+          "https://trust.douyin.com/",
+          "https://pgy.xiaohongshu.com/faq"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "VIRAL-XHS-01": {
+      "domain": "shared",
+      "platform": "xiaohongshu",
+      "kind": "viral_candidate",
+      "status": "reported_performance_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 8,
+      "source": {
+        "urls": [
+          "https://k.sina.com.cn/article_6463672994_18143d2a2001018diy.html"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "VIRAL-DY-01": {
+      "domain": "shared",
+      "platform": "douyin",
+      "kind": "viral_candidate",
+      "status": "reported_performance_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 9,
+      "source": {
+        "urls": [
+          "https://www.huxiu.com/article/3406814.html"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "VIRAL-WX-01": {
+      "domain": "shared",
+      "platform": "channels",
+      "kind": "viral_candidate",
+      "status": "reported_performance_only",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 10,
+      "source": {
+        "urls": [
+          "https://www.zhenrongxi.cn/cases"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "METHOD-VIRAL-01": {
+      "domain": "shared",
+      "platform": "shared",
+      "kind": "method",
+      "status": "current_guidance",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 11,
+      "source": {
+        "urls": [
+          "https://github.com/JaelChen/video-data-dashboard"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "GITHUB-MCP": {
+      "domain": "shared",
+      "platform": "shared",
+      "kind": "external_project",
+      "status": "research_reference",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 12,
+      "source": {
+        "urls": [
+          "https://github.com/github/github-mcp-server"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "GITHUB-NOTERX": {
+      "domain": "shared",
+      "platform": "xiaohongshu",
+      "kind": "external_project",
+      "status": "research_reference",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 13,
+      "source": {
+        "urls": [
+          "https://github.com/jiangmuran/noterx"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "GITHUB-DASHBOARD": {
+      "domain": "shared",
+      "platform": "shared",
+      "kind": "external_project",
+      "status": "research_reference",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 14,
+      "source": {
+        "urls": [
+          "https://github.com/JaelChen/video-data-dashboard"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "GITHUB-EASEL": {
+      "domain": "shared",
+      "platform": "shared",
+      "kind": "external_project",
+      "status": "research_reference",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 15,
+      "source": {
+        "urls": [
+          "https://github.com/ZJU-REAL/Easel"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "GITHUB-MEDIACRAWLER": {
+      "domain": "shared",
+      "platform": "shared",
+      "kind": "external_project",
+      "status": "research_reference",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 16,
+      "source": {
+        "urls": [
+          "https://github.com/NanmiCoder/MediaCrawler"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "GITHUB-UPLOAD": {
+      "domain": "shared",
+      "platform": "shared",
+      "kind": "external_project",
+      "status": "research_reference",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 17,
+      "source": {
+        "urls": [
+          "https://github.com/kuloutoussssss/social-auto-upload"
+        ],
+        "checked_at": "2026-11-25"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    },
+    "GITHUB-FIRST-PARTY": {
+      "domain": "shared",
+      "platform": "xiaohongshu",
+      "kind": "external_project",
+      "status": "research_reference",
+      "layer": "L1",
+      "adapter_id": "shared",
+      "shard": "assets/research-01.jsonl",
+      "line": 18,
+      "source": {
+        "urls": [
+          "https://github.com/wakazhangjiahuang/xhs-content-private-kb/blob/354beb79fe9a35879b90cf37ec1ed577d2912423/README.md"
+        ],
+        "checked_at": "2026-11-25",
+        "ref": "354beb79fe9a35879b90cf37ec1ed577d2912423"
+      },
+      "industry_tags": [],
+      "business_models": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "aliases": []
+    }
+  },
+  "originals": [
+    {
+      "filename": "AI视频指导书(9).docx",
+      "path": "originals/ai-video-guide.docx",
+      "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802"
+    },
+    {
+      "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+      "path": "originals/illustration-guide.docx",
+      "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926"
+    },
+    {
+      "filename": "18插画口播稿（标准样例）(2).xlsx",
+      "path": "originals/illustration-editorial-examples.xlsx",
+      "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e"
+    },
+    {
+      "filename": "插画赛道选题工作台清单(1).xlsx",
+      "path": "originals/illustration-topic-workbench.xlsx",
+      "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6"
+    },
+    {
+      "filename": "仨藏AI视频-标杆70分样稿V5.0(1)(3).md",
+      "path": "originals/ai-video-a01-v5.md",
+      "sha256": "0addececd9874fc6fd0189d300ea9fd20519533694d4003261d16fb7143ba91f"
+    },
+    {
+      "filename": "仨藏_AI视频营销表达方法论与六条60分合格样稿(1)(3).md",
+      "path": "originals/ai-video-six-samples.md",
+      "sha256": "8e44a1de96aa496eb313bb1ed7fbd8d2e71485edf6c6e66eb42938a8b0888fcd"
+    }
+  ],
+  "archives": [
+    {
+      "path": "archive/github-v1.4.1.zip",
+      "sha256": "ac1a461c48d6540588528a35b2c13917f6e3f6529a1d20f0c627e2ef584d263b",
+      "files": 78,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "2fbb4116a1d888f1663f9f54c0570733883b7c3f",
+        "path": ".",
+        "manifest_assets": 76,
+        "manifest_unmatched_paths": []
+      },
+      "status": "historical_only"
+    },
+    {
+      "path": "archive/github-v2.0.0.zip",
+      "sha256": "1fcbc5b1ace36b4e06bd1538fe8190e2e61b8b653f59002be875da27ebbfc522",
+      "files": 100,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "917e31c8dae9caf70979ecca479c5d626014763a",
+        "path": "releases/2.0.0/assets/kb-snapshot",
+        "manifest_assets": 99,
+        "manifest_unmatched_paths": []
+      },
+      "status": "historical_only"
+    },
+    {
+      "path": "archive/github-v2.1.0.zip",
+      "sha256": "58cb3f82178a96e135f953efab105eb44764a00f22cca1ca9ae3dd1505fd628d",
+      "files": 101,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "09c48325c9ea28cf7776f576385a6905986422bc",
+        "path": "releases/2.1.0/assets/kb-snapshot",
+        "manifest_assets": 100,
+        "manifest_unmatched_paths": []
+      },
+      "status": "historical_only"
+    },
+    {
+      "path": "archive/github-v2.3.0.zip",
+      "sha256": "1d1fe9e740b2bf377061f04dc0e0cc1572ca5dd951027383dcbc8335799ab06c",
+      "files": 111,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": []
+      },
+      "status": "historical_only"
+    },
+    {
+      "path": "archive/github-v3.1.0.zip",
+      "sha256": "6c22f49d407f40a58fab08ebcee1093cfec1779205af8f6834b5753e09ea0ff4",
+      "files": 81,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "0a50baaf9585ef05e1819fa53d7cd9715a3c25a9",
+        "path": "releases/3.1.0/assets/kb-snapshot",
+        "manifest_assets": 80,
+        "manifest_unmatched_paths": []
+      },
+      "status": "historical_only"
+    },
+    {
+      "path": "archive/github-v2.0.0.zip",
+      "sha256": "1fcbc5b1ace36b4e06bd1538fe8190e2e61b8b653f59002be875da27ebbfc522",
+      "files": 100,
+      "source": {
+        "filename": "AI口播自动化系统（WorkBuddy）_v2.1.0.zip",
+        "sha256": "7e2833664a062bd336ffd796a56516b8af425af5187bc24d91c7c8601b926ac3",
+        "path": "02_系统/spoken-script-engine/assets/kb-snapshot",
+        "files_different_from_github_v2.3.0": 3
+      },
+      "status": "historical_only"
+    }
+  ],
+  "project_policy": "L3 原件在已授权的客户独立私有存储维护，项目目录不授予额外访问权。",
+  "supersedes_metadata_only": "2026-11-25.1"
+}
