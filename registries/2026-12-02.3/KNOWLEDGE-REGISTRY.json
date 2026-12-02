@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "repository": "wakazhangjiahuang/spoken-script-knowledge-base",
+  "repository_id": "1471932777",
+  "visibility_required": "private",
+  "version": "2026-12-02.3",
+  "asset_ref": "5738fc1f224095ed5830eb5769b8c7430c813250",
+  "manifest_path": "registries/2026-12-02.3/KB-MANIFEST.json",
+  "manifest_sha256": "472fe218ab03a676bebae01ecbed642cdda4d2c9460986b927254e73b44a8df2",
+  "legacy_workbuddy_config": "COMPAT-WORKBUDDY.json"
+}
