@@ -12,6 +12,8 @@
 
 ## Skill 与插件检索
 
+3.8.1 使用 [2026-12-02.1 登记](registries/2026-12-02.1/KNOWLEDGE-REGISTRY.json)。新增买方表达与十字段共用校准、商业插画 V4 表达校准和企业 AI 产品开发适配器，含两赛道的原件定位及校准依据。样稿按 `benchmark_reference_only` 调用。3.8.1 与既有运行分别读取各自记录的固定版本。
+
 3.8.0 从 [V3 登记入口](registries/2026-11-27.1/KNOWLEDGE-REGISTRY.json) 读取当前快照 2026-11-28.1。资产 SHA、适配器与分片见 [Manifest](registries/2026-11-28.1/KB-MANIFEST.json)。分别固定登记提交、资产提交和 Manifest 摘要，A/B 继承同一快照。按适配器检索现行资料，通用方法另查 `shared`。命中条目按原始文档章节或工作表行号引用。
 
 旧指导书、旧工作台与旧索引记录归档。历史条目需显式使用 `historical_only` 或 `include_history`。AI 视频与插画标杆稿保留原来的样本状态。WorkBuddy 旧入口固定在其兼容快照，说明见 [WORKBUDDY.md](WORKBUDDY.md)。往期导入记录见 [history/README.md](history/README.md)。
