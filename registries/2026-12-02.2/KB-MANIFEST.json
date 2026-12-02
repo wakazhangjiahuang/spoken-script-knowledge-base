@@ -1,0 +1,1370 @@
+{
+  "schema_version": 1,
+  "version": "2026-12-02.2",
+  "assets": [
+    {
+      "path": "archive/superseded-v3/2026-11-27.1/assets/ai-video-guide-01.jsonl",
+      "sha256": "8ac283a5e30fd2b24cb3ccb4ea8f7c95f4cea10bad924a37da08d12458322f08",
+      "records": 9,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "historical_only"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "archive/superseded-v3/2026-11-27.1/assets/ai-video-guide-02.jsonl",
+      "sha256": "a3cdf0721dbd6acb299c4cc413304f8b11f316ede309db05b2dbe99a8cd71d36",
+      "records": 6,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "historical_only"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "archive/superseded-v3/2026-11-27.1/assets/illustration-guide-01.jsonl",
+      "sha256": "4fe16894c04e757708dc600c42efc8d7e25570e011706f69aa5a34159d361267",
+      "records": 12,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "historical_only"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "archive/superseded-v3/2026-11-27.1/assets/illustration-guide-02.jsonl",
+      "sha256": "3fe8886f791a1acd28f016334114ab3ff6b97c1d49237b741d471ea52077810d",
+      "records": 6,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "historical_only"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "archive/superseded-v3/2026-11-27.1/assets/illustration-topic-workbench-01.jsonl",
+      "sha256": "fb1a2790ae7cc37c450cf29e224096bf1063314c38c32f4f2159cceda510bfe1",
+      "records": 6,
+      "kinds": [
+        "topic"
+      ],
+      "statuses": [
+        "historical_only"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "archive/superseded-v3/2026-11-27.1/assets/illustration-topic-workbench-02.jsonl",
+      "sha256": "c2657be7503118be41a7f173204a69064857d3cf355afe3b862de87c6d70aa10",
+      "records": 6,
+      "kinds": [
+        "topic"
+      ],
+      "statuses": [
+        "historical_only"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "archive/superseded-v3/2026-11-27.1/assets/illustration-topic-workbench-03.jsonl",
+      "sha256": "241e226221b64ac7fe25b3dd011fcd7f33ee3b4e7bcb142b1ca51ff96813aadc",
+      "records": 9,
+      "kinds": [
+        "topic"
+      ],
+      "statuses": [
+        "historical_only"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "archive/superseded-v3/2026-11-27.1/assets/illustration-topic-workbench-04.jsonl",
+      "sha256": "36c1285d75eb133af2c8638c6611ae669379c1bb0a9c1e81a159b8a690b78248",
+      "records": 2,
+      "kinds": [
+        "topic"
+      ],
+      "statuses": [
+        "historical_only"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/ai-video-a01-v5-01.jsonl",
+      "sha256": "66968da610819e7ab2a64eb7ed50a3e5040638f9fadb908682a6de56822452b5",
+      "records": 3,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "benchmark_reference_only"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/ai-video-a01-v5-02.jsonl",
+      "sha256": "18d2fe8e010a392fd4e67103b4ddb4e449764b582c876cc29da8606b0f1bda4e",
+      "records": 4,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "benchmark_reference_only"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/ai-video-a01-v5-03.jsonl",
+      "sha256": "5bfafee3f3b5ed46968ca9c19742b68296fc7a68d5bc35c87d4ece31f6a86fb5",
+      "records": 2,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "benchmark_reference_only"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/ai-video-six-samples-01.jsonl",
+      "sha256": "00ab9dfba3e0b012adcb1d43fc9598b1b81b0ba3e00806672ecc9c15b10b73e4",
+      "records": 6,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "candidate_not_performance_verified",
+        "reference_only"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/ai-video-six-samples-02.jsonl",
+      "sha256": "d19375dfc5b682c002b56ae9e829ad9b4c96021c5d41fc3c30d663a500f9e706",
+      "records": 2,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "candidate_not_performance_verified",
+        "reference_only"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/history-01.jsonl",
+      "sha256": "3fda6f0c81078749c2c45280b27ebd19944dc970b8d48448de4234ee6c0b20a4",
+      "records": 11,
+      "kinds": [
+        "archive"
+      ],
+      "statuses": [
+        "historical_only"
+      ],
+      "domains": [
+        "shared"
+      ],
+      "platforms": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "path": "assets/history-02.jsonl",
+      "sha256": "54e18ab3448c2fd6f4ccef4e45e0a42ef69ce1d85529bb1e012052f523db786a",
+      "records": 10,
+      "kinds": [
+        "archive"
+      ],
+      "statuses": [
+        "historical_only"
+      ],
+      "domains": [
+        "shared"
+      ],
+      "platforms": [
+        "channels",
+        "douyin"
+      ]
+    },
+    {
+      "path": "assets/history-03.jsonl",
+      "sha256": "614b20ad1969402bf17d1d92c7be2f238497677af6c483454ea307c281a750b3",
+      "records": 3,
+      "kinds": [
+        "archive"
+      ],
+      "statuses": [
+        "historical_only"
+      ],
+      "domains": [
+        "shared"
+      ],
+      "platforms": [
+        "channels"
+      ]
+    },
+    {
+      "path": "assets/illustration-editorial-examples-01.jsonl",
+      "sha256": "222401de92339e3379103a3296d7744df363cc2fdebefb606dae495bb3724984",
+      "records": 3,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "editorial_reference"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "xiaohongshu"
+      ]
+    },
+    {
+      "path": "assets/illustration-editorial-examples-02.jsonl",
+      "sha256": "383e92e8e1a23b308757557cde8813ad3bcfce6df4e2730e75f5230c26a334c0",
+      "records": 3,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "editorial_reference"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "xiaohongshu"
+      ]
+    },
+    {
+      "path": "assets/illustration-editorial-examples-03.jsonl",
+      "sha256": "e9dbc37dec4e99cfedb573ddd1cfa3a021d9519ab432706ad4d5fd75e12ff5ac",
+      "records": 3,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "editorial_reference"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "douyin"
+      ]
+    },
+    {
+      "path": "assets/illustration-editorial-examples-04.jsonl",
+      "sha256": "f92b074cfa63ce3bfc10d3034b37775d57be75ba2709245ccfc1314df8964f8e",
+      "records": 3,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "editorial_reference"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "douyin"
+      ]
+    },
+    {
+      "path": "assets/illustration-editorial-examples-05.jsonl",
+      "sha256": "cbecf7f08c80a6b8fb16fbfcab9e062befac7e345041b717185312dd74d41d16",
+      "records": 3,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "editorial_reference"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "channels"
+      ]
+    },
+    {
+      "path": "assets/illustration-editorial-examples-06.jsonl",
+      "sha256": "87e3f3d33d906b015dba943e272aec91c8ea985deb639be5d61784e1508ab294",
+      "records": 3,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "editorial_reference"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "channels"
+      ]
+    },
+    {
+      "path": "assets/research-01.jsonl",
+      "sha256": "de5cf4fa17e23e0b7141cc2e0672c0f4f481204481310b68c304986b3cb483fc",
+      "records": 18,
+      "kinds": [
+        "external_project",
+        "method",
+        "platform_hypothesis",
+        "platform_rule",
+        "viral_candidate"
+      ],
+      "statuses": [
+        "current_guidance",
+        "official_source",
+        "reported_performance_only",
+        "research_reference",
+        "working_hypothesis"
+      ],
+      "domains": [
+        "shared"
+      ],
+      "platforms": [
+        "channels",
+        "douyin",
+        "shared",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "path": "assets/v3/ai-video/audience-01.jsonl",
+      "sha256": "81190fa6caf9da099a597601a2d92e06d25f566e1a4c0c1d37011490bb9c64cf",
+      "records": 8,
+      "kinds": [
+        "audience"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/ai-video/buyer-01.jsonl",
+      "sha256": "68921d8e80684c89a1a25d6fc632063ad2094b624dd1df194fe9d67621a37d57",
+      "records": 11,
+      "kinds": [
+        "buyer"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/ai-video/guide-01.jsonl",
+      "sha256": "7f5b37270730c6d51c2ef983c7fdb1117b443c6768e902fbc5177658202a41e3",
+      "records": 8,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/ai-video/guide-02.jsonl",
+      "sha256": "72a0a9e4a1c0e207a3210231703b6ff55691f68fced47b31b0115ddf6ef554cf",
+      "records": 3,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/ai-video/mapping-01.jsonl",
+      "sha256": "05ee5b1d6ae1e5caec9a6ab77cf38f151c5b9b4e11ffa699a98c583f3448b260",
+      "records": 19,
+      "kinds": [
+        "mapping"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/ai-video/offer-01.jsonl",
+      "sha256": "24d9c213095d446cd36c382d4a41eb3883a00caf664327f058c9c0264573da08",
+      "records": 9,
+      "kinds": [
+        "offer"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/ai-video/platform-01.jsonl",
+      "sha256": "72540495d98afb41155f6fcfb297d9e6228764ef688f0a6d75b39e8131aa6d62",
+      "records": 3,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "channels",
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "path": "assets/v3/ai-video/topic-01.jsonl",
+      "sha256": "a2613397df8b0a53415828134cbc7b6c623702fc7e1789baf566951d63822106",
+      "records": 18,
+      "kinds": [
+        "topic"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/ai-video/topic-02.jsonl",
+      "sha256": "f5b5680b5139c9a7f73e42d2a2e51820e26614f697073b76f20397f493cc367e",
+      "records": 2,
+      "kinds": [
+        "topic"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "ai_video"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/hot-spring/adapter-redirect.jsonl",
+      "sha256": "b37806ebb7bbf7687b178668e8436d4814d0980475ec23d51375bc26116299fb",
+      "records": 1,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "hot_spring"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/illustration/audience-01.jsonl",
+      "sha256": "e30076eb360aafe0588e50f359077e1535868eb203c76450c4a970124fffd2b1",
+      "records": 11,
+      "kinds": [
+        "audience"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/illustration/audience-02.jsonl",
+      "sha256": "00af9e2c30261744683ce42981353c0d94d309167f991af3386fbfada08733f5",
+      "records": 1,
+      "kinds": [
+        "audience"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/illustration/buyer-01.jsonl",
+      "sha256": "c5415a265f2a9cf31ebe5054bc001d1cd21caee3724f06a376a255b7d769d7dd",
+      "records": 15,
+      "kinds": [
+        "buyer"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/illustration/buyer-02.jsonl",
+      "sha256": "48d79589eece00f2fe171b909d6549a2e9472ae3e6254c6710072cdf87c3ba53",
+      "records": 15,
+      "kinds": [
+        "buyer"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/illustration/buyer-03.jsonl",
+      "sha256": "7c2021125a172f5c4298e80c7e1a8b3b56831bc2b74606fc1c9f0397395b6011",
+      "records": 12,
+      "kinds": [
+        "buyer"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/illustration/guide-01.jsonl",
+      "sha256": "e63bbebe3ba4633d3fcf1e5d6d2e5227061a9f1a48e2291cc497268f13804fb7",
+      "records": 8,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/illustration/guide-02.jsonl",
+      "sha256": "8b5cc30c678b143e3a12d7281667dfe3fd3fb75dd98cdb1345fc681422c8b1e5",
+      "records": 3,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/illustration/mapping-01.jsonl",
+      "sha256": "fca37c7187adec2606a3129ba21a62b8533c8ec2ef4a1554519ed6fded8b1760",
+      "records": 20,
+      "kinds": [
+        "mapping"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/illustration/mapping-02.jsonl",
+      "sha256": "2df60ba48c69e7b8b25f0c0cefd3f3c5a74d39e86524da2a5385a60d095c2a00",
+      "records": 21,
+      "kinds": [
+        "mapping"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/illustration/mapping-03.jsonl",
+      "sha256": "638c342049494a4e9aa8984288fff1b887020fcbae01ac9142797c77f438f227",
+      "records": 13,
+      "kinds": [
+        "mapping"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/illustration/offer-01.jsonl",
+      "sha256": "57ae0e5c461bf2ea97b1c579cd262a64d016f9cec5248f0778ff4d985ed99562",
+      "records": 9,
+      "kinds": [
+        "offer"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/illustration/platform-01.jsonl",
+      "sha256": "286dbab117339f940dcecc46a95569af938bf0a8a6b667f63cf53b2bccc9a74c",
+      "records": 3,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "channels",
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "path": "assets/v3/illustration/topic-01.jsonl",
+      "sha256": "6bf177d936e01d65fa642ca95eafd06cf8edd303684a3a22f673852fad56ac00",
+      "records": 18,
+      "kinds": [
+        "topic"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/illustration/topic-02.jsonl",
+      "sha256": "3a2092e5949df5887d68fe5245521b31daaac114d750cfdecd4691e451fc50b8",
+      "records": 6,
+      "kinds": [
+        "topic"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/longshouqiao-hot-spring/audience-01.jsonl",
+      "sha256": "a5f6b820de4989674636ebf95f9295737ef76dcf5ba1679c90c29ffe92572853",
+      "records": 12,
+      "kinds": [
+        "audience"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "hot_spring"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/longshouqiao-hot-spring/audience-02.jsonl",
+      "sha256": "11de8a334ab316eda3c6de519f768dedc79364b6a2f50b2bcf058afced04ab0d",
+      "records": 9,
+      "kinds": [
+        "audience"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "hot_spring"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/longshouqiao-hot-spring/buyer-01.jsonl",
+      "sha256": "2876539739de322abbd327928b094ef93feeeb8a75443bc1850225eb0febbdcd",
+      "records": 8,
+      "kinds": [
+        "buyer"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "hot_spring"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/longshouqiao-hot-spring/guide-01.jsonl",
+      "sha256": "2fe83d3d5a44ebc7d9ebaf3a8faa189859a7a98952f56b7403cd9fe0ca18e57c",
+      "records": 8,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "hot_spring"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/longshouqiao-hot-spring/guide-02.jsonl",
+      "sha256": "4e552eb70babf785a34de9662cdcf0fb4c16a54b18fe43f8ccdbb941b028b719",
+      "records": 2,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "hot_spring"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/longshouqiao-hot-spring/mapping-01.jsonl",
+      "sha256": "0966f3d336c0336406343ad2d9c6a3201eb565ca02c2b521266c5d6c16fef6d9",
+      "records": 20,
+      "kinds": [
+        "mapping"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "hot_spring"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/longshouqiao-hot-spring/mapping-02.jsonl",
+      "sha256": "17c0e5fd294cc9606cc0e854f21d32f58fb02512d4301e270db7890fb0963873",
+      "records": 23,
+      "kinds": [
+        "mapping"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "hot_spring"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/longshouqiao-hot-spring/mapping-03.jsonl",
+      "sha256": "71804a875d61916ee949ff3ce56e650b1c20572354333657b57fa8557afc5993",
+      "records": 8,
+      "kinds": [
+        "mapping"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "hot_spring"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/longshouqiao-hot-spring/offer-01.jsonl",
+      "sha256": "c9f735b4f386f3bdfa86ae076e9367500810ac85a5d212a448d0162e08df8971",
+      "records": 9,
+      "kinds": [
+        "offer"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "hot_spring"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/longshouqiao-hot-spring/platform-01.jsonl",
+      "sha256": "a6768e864dcdcfa660284a8a8b05e465c3acbf747960ced22239099316a4d429",
+      "records": 3,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "hot_spring"
+      ],
+      "platforms": [
+        "channels",
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "path": "assets/v3/longshouqiao-hot-spring/project-01.jsonl",
+      "sha256": "e03c8e8ec596e3cc16167766d02fc12d7cfe3fef3b087e429602bc886bfde526",
+      "records": 18,
+      "kinds": [
+        "project_evidence",
+        "sample"
+      ],
+      "statuses": [
+        "editorial_reference",
+        "reference_only"
+      ],
+      "domains": [
+        "hot_spring"
+      ],
+      "platforms": [
+        "shared"
+      ],
+      "project_scope": "LSQ-001"
+    },
+    {
+      "path": "assets/v3/longshouqiao-hot-spring/project-02.jsonl",
+      "sha256": "7a2436d3be1de70eaac0ad416bfe055acb3d899dd834fc3f57d7cc4f33585988",
+      "records": 17,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "editorial_reference"
+      ],
+      "domains": [
+        "hot_spring"
+      ],
+      "platforms": [
+        "shared"
+      ],
+      "project_scope": "LSQ-001"
+    },
+    {
+      "path": "assets/v3/longshouqiao-hot-spring/topic-01.jsonl",
+      "sha256": "45ec961b48e7b7a823e144bf7f255d86d22ee099c239173eb32f201698ae9700",
+      "records": 20,
+      "kinds": [
+        "topic"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "hot_spring"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/longshouqiao-hot-spring/topic-02.jsonl",
+      "sha256": "96516fd3e3fd2030264a54ce173dcc968fb6b51fb59bac0284b24b3a0853c9f8",
+      "records": 19,
+      "kinds": [
+        "topic"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "hot_spring"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/v3/longshouqiao-hot-spring/topic-03.jsonl",
+      "sha256": "2b0dc48c20b1816172bd23354b75da7e282e76d5b5c6233cf633851dd70338b0",
+      "records": 17,
+      "kinds": [
+        "topic"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "hot_spring"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/calibration/2026-12-02.1/shared.jsonl",
+      "sha256": "63a35883b28c0d80d54e7b0da1e0490b65203c8f69dd38b694b8577727b01a55",
+      "records": 1,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "shared"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/calibration/2026-12-02.1/illustration.jsonl",
+      "sha256": "174d1cd1cc061f4277c48884c3d5dd11474d74c1c0751928c3299feff0290fc4",
+      "records": 3,
+      "kinds": [
+        "guidance",
+        "sample"
+      ],
+      "statuses": [
+        "benchmark_reference_only",
+        "current_guidance"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/calibration/2026-12-02.1/ai_product_development.jsonl",
+      "sha256": "54f0ca91523fd2afceb8b4997419f3a95a43b349eb9d279de65e6d28b44576f6",
+      "records": 4,
+      "kinds": [
+        "guidance",
+        "sample"
+      ],
+      "statuses": [
+        "benchmark_reference_only",
+        "current_guidance"
+      ],
+      "domains": [
+        "ai_product_development"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/calibration/2026-12-02.2/shared.jsonl",
+      "sha256": "5b1ea9fe185439cf76a0575de83bc12c1cb42123c5bdcd3a5f521c525c1fec0f",
+      "records": 1,
+      "kinds": [
+        "guidance"
+      ],
+      "statuses": [
+        "current_guidance"
+      ],
+      "domains": [
+        "shared"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/calibration/2026-12-02.2/illustration.jsonl",
+      "sha256": "97cffdb02bfc14e98f9b3337414621736175cd8b31ca516785e9fd6c54bf0199",
+      "records": 1,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "benchmark_reference_only"
+      ],
+      "domains": [
+        "illustration"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    },
+    {
+      "path": "assets/calibration/2026-12-02.2/ai_product_development.jsonl",
+      "sha256": "d85d2ae471c87ff96bd7ae321225586b44de8269b0956b24e43a141a7cd9f672",
+      "records": 1,
+      "kinds": [
+        "sample"
+      ],
+      "statuses": [
+        "benchmark_reference_only"
+      ],
+      "domains": [
+        "ai_product_development"
+      ],
+      "platforms": [
+        "shared"
+      ]
+    }
+  ],
+  "originals": [
+    {
+      "filename": "18插画口播稿（标准样例）(2).xlsx",
+      "path": "originals/illustration-editorial-examples.xlsx",
+      "sha256": "e40ee72ff387d5e68f22843e8254db7016e2ce8d9ea5be79658c9b8390613d2e"
+    },
+    {
+      "filename": "仨藏AI视频-标杆70分样稿V5.0(1)(3).md",
+      "path": "originals/ai-video-a01-v5.md",
+      "sha256": "0addececd9874fc6fd0189d300ea9fd20519533694d4003261d16fb7143ba91f"
+    },
+    {
+      "filename": "仨藏_AI视频营销表达方法论与六条60分合格样稿(1)(3).md",
+      "path": "originals/ai-video-six-samples.md",
+      "sha256": "8e44a1de96aa496eb313bb1ed7fbd8d2e71485edf6c6e66eb42938a8b0888fcd"
+    },
+    {
+      "filename": "AI视频赛道商业化与内容营销指导书_V3深化校正版.docx",
+      "path": "originals/ai-video-guide.docx",
+      "sha256": "e9ffaf51f267c7f3d4eb02e2f1083215fa9d172a0d44837c3d72d97cc1d259e1"
+    },
+    {
+      "filename": "AI视频赛道选题工作台_V3深化校正版.xlsx",
+      "path": "originals/ai-video-topic-workbench.xlsx",
+      "sha256": "d5e27409b5f52517e01ed0e01f20438100ba28f5c052577762580e4d55dfb761"
+    },
+    {
+      "filename": "商业插画赛道商业化与内容营销指导书_V3深化校正版.docx",
+      "path": "originals/illustration-guide.docx",
+      "sha256": "3aca46ea1116a3f175cf9483794ad53a54bf0cb5f3ebf03396081c0f508e0d8c"
+    },
+    {
+      "filename": "商业插画赛道选题工作台_V3深化校正版.xlsx",
+      "path": "originals/illustration-topic-workbench.xlsx",
+      "sha256": "c85da0fe9a67fd1fc8185f4fb634767d2104c855c995199999fa3696e605382b"
+    },
+    {
+      "filename": "温泉赛道商业化与内容营销指导书_长寿桥星空温泉_V3深化校正版.docx",
+      "path": "originals/longshouqiao-hot-spring-guide.docx",
+      "sha256": "55e840601b0b1cc1a3a1abd8cb87ef02e06a532b0869e99c6f478c8fbec56f8e",
+      "project_scope": "LSQ-001"
+    },
+    {
+      "filename": "温泉赛道选题工作台_长寿桥星空温泉_V3深化校正版.xlsx",
+      "path": "originals/longshouqiao-hot-spring-topic-workbench.xlsx",
+      "sha256": "ca42d1eb81b0ff42154020fe0d2aa394027b30eb805ad79c47a329e0ca74cd5b",
+      "project_scope": "LSQ-001"
+    }
+  ],
+  "archives": [
+    {
+      "path": "archive/github-v1.4.1.zip",
+      "sha256": "ac1a461c48d6540588528a35b2c13917f6e3f6529a1d20f0c627e2ef584d263b",
+      "files": 78,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "2fbb4116a1d888f1663f9f54c0570733883b7c3f",
+        "path": ".",
+        "manifest_assets": 76,
+        "manifest_unmatched_paths": []
+      },
+      "status": "historical_only"
+    },
+    {
+      "path": "archive/github-v2.0.0.zip",
+      "sha256": "1fcbc5b1ace36b4e06bd1538fe8190e2e61b8b653f59002be875da27ebbfc522",
+      "files": 100,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "917e31c8dae9caf70979ecca479c5d626014763a",
+        "path": "releases/2.0.0/assets/kb-snapshot",
+        "manifest_assets": 99,
+        "manifest_unmatched_paths": []
+      },
+      "status": "historical_only"
+    },
+    {
+      "path": "archive/github-v2.1.0.zip",
+      "sha256": "58cb3f82178a96e135f953efab105eb44764a00f22cca1ca9ae3dd1505fd628d",
+      "files": 101,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "09c48325c9ea28cf7776f576385a6905986422bc",
+        "path": "releases/2.1.0/assets/kb-snapshot",
+        "manifest_assets": 100,
+        "manifest_unmatched_paths": []
+      },
+      "status": "historical_only"
+    },
+    {
+      "path": "archive/github-v2.3.0.zip",
+      "sha256": "1d1fe9e740b2bf377061f04dc0e0cc1572ca5dd951027383dcbc8335799ab06c",
+      "files": 111,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "b31a0efb045894237eede791656df88e438c734d",
+        "path": "releases/2.3.0/assets/kb-snapshot",
+        "manifest_assets": 110,
+        "manifest_unmatched_paths": []
+      },
+      "status": "historical_only"
+    },
+    {
+      "path": "archive/github-v3.1.0.zip",
+      "sha256": "6c22f49d407f40a58fab08ebcee1093cfec1779205af8f6834b5753e09ea0ff4",
+      "files": 81,
+      "source": {
+        "repository": "wakazhangjiahuang/spoken-script-engine",
+        "ref": "0a50baaf9585ef05e1819fa53d7cd9715a3c25a9",
+        "path": "releases/3.1.0/assets/kb-snapshot",
+        "manifest_assets": 80,
+        "manifest_unmatched_paths": []
+      },
+      "status": "historical_only"
+    },
+    {
+      "path": "archive/github-v2.0.0.zip",
+      "sha256": "1fcbc5b1ace36b4e06bd1538fe8190e2e61b8b653f59002be875da27ebbfc522",
+      "files": 100,
+      "source": {
+        "filename": "AI口播自动化系统（WorkBuddy）_v2.1.0.zip",
+        "sha256": "7e2833664a062bd336ffd796a56516b8af425af5187bc24d91c7c8601b926ac3",
+        "path": "02_系统/spoken-script-engine/assets/kb-snapshot",
+        "files_different_from_github_v2.3.0": 3
+      },
+      "status": "historical_only"
+    }
+  ],
+  "counts_by_status": {
+    "benchmark_reference_only": 13,
+    "historical_only": 80,
+    "reference_only": 19,
+    "candidate_not_performance_verified": 6,
+    "editorial_reference": 36,
+    "official_source": 3,
+    "working_hypothesis": 3,
+    "current_guidance": 404,
+    "reported_performance_only": 3,
+    "research_reference": 7
+  },
+  "adapter_registry": {
+    "path": "registries/2026-12-02.2/ADAPTER-REGISTRY.json",
+    "sha256": "7e6a467cc86ee21b0927bb885237a4430d0a11f99bbc403c8ab7901eb4fb3164"
+  },
+  "catalog": {
+    "path": "registries/2026-12-02.2/ASSET-CATALOG.json",
+    "sha256": "e6e7b4cd440a79ad015b41cddb11bc2960c4365499efa5de238af99ad6b099c2"
+  },
+  "previous_release": {
+    "version": "2026-12-02.1",
+    "asset_ref": "c506e735dbb5bbe773eea7bf335c4373b52eff05"
+  },
+  "superseded_originals": [
+    {
+      "filename": "AI视频指导书(9).docx",
+      "path": "archive/superseded-v3/2026-11-27.1/originals/ai-video-guide.docx",
+      "sha256": "6f328d7bfcb5a3d7220a88d13c43fee1751b3ba3075b17dcf4fcf4478a102802",
+      "previous_path": "originals/ai-video-guide.docx",
+      "status": "historical_only"
+    },
+    {
+      "filename": "插画赛道商业化与内容营销指导书1123(2).docx",
+      "path": "archive/superseded-v3/2026-11-27.1/originals/illustration-guide.docx",
+      "sha256": "81691a6ba8bb9bdeace0cc0d201d4ec1426e9126bbebe3842acfd33d7e7df926",
+      "previous_path": "originals/illustration-guide.docx",
+      "status": "historical_only"
+    },
+    {
+      "filename": "插画赛道选题工作台清单(1).xlsx",
+      "path": "archive/superseded-v3/2026-11-27.1/originals/illustration-topic-workbench.xlsx",
+      "sha256": "62c1d75d8802d24be99d298457e75116c86303664b4721e59ff97625c676bfa6",
+      "previous_path": "originals/illustration-topic-workbench.xlsx",
+      "status": "historical_only"
+    }
+  ],
+  "calibration_sources": {
+    "path": "assets/calibration/2026-12-02.1/SOURCES.json",
+    "sha256": "e3ce2df6b606191be80349830b9a8d40eb3ae67f1a7048aead9f660a1f631cb3"
+  }
+}
