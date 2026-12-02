@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "ill-card": {
+      "filename": "插画信息卡.webp",
+      "original_sha256": "1ba893b3e935c9f839edac83ac2b4ceafdeea017ef471813ace2c9ffe9452b6e",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_2ac1ecf7f5a88191b99769d25c4190d6&account_id=personal"
+    },
+    "ill-guide": {
+      "filename": "插画营销指导书_V4.0(4).docx",
+      "original_sha256": "db908f06e320cb92606e5de280e0890a8f52be3137d51cb9d8a750b281a32c76",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_e8dd431731688191bd000eaf1c37aed1&account_id=personal"
+    },
+    "ill-case": {
+      "filename": "插画营销口播案例 A01｜婴童拍水垫(2).txt",
+      "original_sha256": "a89328203d11c080fd28518c5a7aed3076fb2d2ddaa8eee9fafff1490467fad0",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_171140a3a5d08191ba21190e97abeae7&account_id=personal"
+    },
+    "ai-card": {
+      "filename": "技域公司_AI产品开发赛道_十字段信息卡_V1.0.xlsx",
+      "original_sha256": "3df41812f151a978800b4b15174df14e655e0da3cc6d00b3b021b08d7726a414",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_67e293451c308191a53f2e1bf1e28942&account_id=personal"
+    },
+    "ai-guide": {
+      "filename": "技域公司_AI系列产品开发赛道指导书_V1.0.docx",
+      "original_sha256": "52fa90745e03509755d6ea4e5d8e2304bdcfacb31ece3e65eff68fdb58836d67",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_145d14ae77b08191829743c5f50063bf&account_id=personal"
+    },
+    "ai-cases": {
+      "filename": "技域公司_三篇达标口播稿_逐字段标杆案例库_V1.0.docx",
+      "original_sha256": "d436042dcac508db3c182ce7e838efa818bf252fe10f4882d966533510693e1a",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_cab08bd2eeb88191b1984ab8fd3d0d72&account_id=personal"
+    },
+    "ai-sim": {
+      "filename": "技域公司_模拟案例与虚构场景使用规范_V1.0.md",
+      "original_sha256": "c5ca7fd5acbb454801c7a857abe1a60f500e8a4794a017a23e29545317a0c11a",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_541b281655088191ac645dcf44e92ae5&account_id=personal"
+    }
+  },
+  "scope": "字段指导与编辑校准。原始项目素材留在原权限范围。"
+}
