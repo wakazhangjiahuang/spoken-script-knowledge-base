@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "waka.samzhang@gmail.com",
+    "name": "jiahuang zhang"
+  },
+  "description": "口播稿引擎 3.8.3，按购买证据与营销表达策划 A 选题和 B 成稿，支持三平台、XLSX、真人和 H3 执行卡。",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Script writing",
+          "Content research",
+          "Spreadsheet generation",
+          "AI video production planning",
+          "Illustration and surface-pattern marketing planning",
+          "Editorial quality assurance",
+          "Source and release validation",
+          "Independent review evidence",
+          "External outcome feedback"
+        ],
+        "category": "Communication",
+        "defaultPrompt": "使用 $spoken-script-engine。根据本轮资料判断客户正在做什么决定、为什么会选这个方案。默认交选题确认板，确认后再按指定平台和格式成稿。",
+        "developerName": "jiahuang zhang",
+        "displayName": "口播稿引擎",
+        "longDescription": "A 按当轮要求交付选题提案，B 扩写用户选中的篇目。交接绑定原始来源、客户任务与锁定原文。保留三平台、插画与 AI 视频制作流程、XLSX、真人拍摄及 H3 数字人执行卡。",
+        "shortDescription": "A选题提案、B口播成稿与证据交接"
+      }
+    }
+  },
+  "name": "spoken-script-engine",
+  "version": "3.8.3"
+}

@@ -2,6 +2,7 @@
 
 本目录是网页的维护源。策略索引与模板来自上传的知演 V2.1 源码，业务资料统一从本私有仓库的四赛道与现行登记取得。
 
+- [打开知演独立工作台](https://spoken-script-workbench.wakazhang.chatgpt.site/)
 - [口播稿引擎 Skill](https://chatgpt.com/plugins/plugins_6ae71c4da6508191ad13b744c6897aff)
 - [四赛道入口](../../README.md)
 - [任务包交接](bridge/README.md)

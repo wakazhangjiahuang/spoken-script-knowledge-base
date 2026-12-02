@@ -1,0 +1,63 @@
+{
+  "plugin_id": "plugins_6ae71c4da6508191ad13b744c6897aff",
+  "plugin_version": "3.8.3",
+  "core": "3.6.1",
+  "scope": "USER",
+  "visibility": "PRIVATE",
+  "release_id": "pluginrel_6b1038dba0108191a7a018b61f584859",
+  "previous_release_id": "pluginrel_6b0f89ac6b488191918ee7ace909c9da",
+  "knowledge": {
+    "schema_version": 1,
+    "repository": "wakazhangjiahuang/spoken-script-knowledge-base",
+    "repository_id": "1471932777",
+    "visibility_required": "private",
+    "version": "2026-12-02.4",
+    "asset_ref": "318f4283eb54b7209dfc3db3fe6b1dc9ef630a25",
+    "manifest_path": "registries/2026-12-02.4/KB-MANIFEST.json",
+    "manifest_sha256": "5c52a28f0629a9b13ccfef7f890b611fab8849256f51e2359ef1f8a7d08198c6",
+    "legacy_workbuddy_config": "COMPAT-WORKBUDDY.json",
+    "registry_ref": "694497f8283538329408200d5e0f418248c02ceb"
+  },
+  "website": {
+    "url": "https://spoken-script-workbench.wakazhang.chatgpt.site/",
+    "access": "owner-only",
+    "source_ref": "318f4283eb54b7209dfc3db3fe6b1dc9ef630a25",
+    "source_path": "apps/zhiyan",
+    "projection_ref": "19184bd38ae6d15b6047a34393eaa16d99bebb90",
+    "deployment_id": "appgdep_6b1038b07518819180e1323d552b51f7"
+  },
+  "overlay": [
+    {
+      "path": ".codex-plugin/plugin.json",
+      "sha256": "c39a308fd534baa3932688f4340445da435d2abbd66e7d861b6a3da24ffdba49"
+    },
+    {
+      "path": "plugin.json",
+      "sha256": "678695978716a8f385b10c96999f85faee1edcdbdb6aa429b3201add3b851755"
+    },
+    {
+      "path": "skills/spoken-script-engine/PACKAGE-METADATA.json",
+      "sha256": "40b22a38f4536c89dc6837464ad27f2559ac41be8d2da9b16e35bc6295874937"
+    },
+    {
+      "path": "skills/spoken-script-engine/SKILL.md",
+      "sha256": "f30b761bf046b4630ed3c18718497621bfd1862b35458657bbf43ccf3a4772d3"
+    },
+    {
+      "path": "skills/spoken-script-engine/assets/connection-config.json",
+      "sha256": "f74d4ae1eb51f1f78feb3b89eea4e1fa51e8f48941b26bd68751f374dd79ceee"
+    },
+    {
+      "path": "skills/spoken-script-engine/scripts/decision_v3.py",
+      "sha256": "62ea5b1b93567809497b65a1a8f89232a212d25022f9a7221a1ff961db4125c1"
+    },
+    {
+      "path": "skills/spoken-script-engine/scripts/proposal_handoff.py",
+      "sha256": "ed35ee32459fc804a81c535b7fb0608cf63aad2524df2ae479754ffa5fa76d51"
+    },
+    {
+      "path": "skills/spoken-script-engine/scripts/zhiyan_packet.py",
+      "sha256": "8e3c93515711227f231c46af8977ee86c09c73ec1976ea2db27e26ef9187dbf2"
+    }
+  ]
+}

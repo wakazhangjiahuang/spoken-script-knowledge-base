@@ -1,0 +1,159 @@
+{
+  "version": "3.8.3",
+  "status": "release_pinned",
+  "storyboard": {
+    "repository": "wakazhangjiahuang/ai-video-storyboard",
+    "asset_ref": "df2d353be470d411fc1f3a523cb513a2f34ba09f",
+    "entrypoint": "knowledge/index.json",
+    "optional_indexes": {
+      "talking": "indexes/REF-BASE10/S06.json",
+      "tutorial": "indexes/REF-BASE10/S04.json",
+      "comparison": "indexes/REF-BASE10/S08.json",
+      "sound": "indexes/KB-CINEMA/S11.json"
+    }
+  },
+  "spoken": {
+    "repository": "wakazhangjiahuang/spoken-script-engine",
+    "visibility_required": "public",
+    "registry": "REPO-REGISTRY.json",
+    "registry_commit": "2df012b9a6e849f0e1ca5d8982539109401ef1c8",
+    "manifest_ref": "486ad53295dd3e7d1268b570dadd55f47d5bab90",
+    "asset_ref": "0a67b571c3fb96e7257c32607277d74587b89ab3",
+    "version": "3.6.1",
+    "visibility": "public",
+    "base_path": "releases/3.1.1/",
+    "manifest_path": "releases/3.1.1/references/ai-video-workbook-schema.json",
+    "engine_path": "releases/3.1.1/",
+    "overlay_paths": [
+      "releases/3.1.3/",
+      "releases/3.2.0/",
+      "releases/3.2.1/",
+      "releases/3.3.0/",
+      "releases/3.4.0/",
+      "releases/3.4.1/",
+      "releases/3.4.2/",
+      "releases/3.4.3/",
+      "releases/3.5.0/",
+      "releases/3.5.1/",
+      "releases/3.6.0/",
+      "releases/3.6.1/"
+    ],
+    "active_overlay_path": "releases/3.6.1/",
+    "sample_index_path": "releases/3.2.1/references/ai-video-sample-index.jsonl",
+    "sample_governance_path": "releases/3.2.1/references/ai-video-sample-governance.md",
+    "previous_root_assets": "removed_from_current_branch_history_retained",
+    "checked_at": "2026-11-24",
+    "engine_ref_policy": "asset_ref_for_active_overlay_manifest_ref_for_ai_video_sample_registry_commit_for_registry_pin",
+    "source_release": "20261124-spoken-script-engine-v3.6.1-four-layer-evidence-closure",
+    "sample_retrieval_policy": "Runtime, source-evidence and 15-point acceptance rules are pinned to active v3.6.1 asset_ref. AI-video sample index/governance remains pinned to manifest_ref 486ad53295dd3e7d1268b570dadd55f47d5bab90. Registry metadata is pinned separately by registry_commit. Never conflate refs or fall back to main.",
+    "sample_runtime_contract_path": "references/ai-video-sample-runtime-contract.md",
+    "sample_source_manifest_path": "references/ai-video-sample-source-manifest.json",
+    "workflow_release": {
+      "version": "3.7.0",
+      "path": "releases/3.7.0/",
+      "ref": "de072064fa593deb991fb20c2a1eb2b21f1c0085",
+      "registry_commit": "0a50baaf9585ef05e1819fa53d7cd9715a3c25a9"
+    },
+    "workflow_v3": {
+      "version": "3.8.0",
+      "path": "releases/3.8.0/",
+      "ref": "26f715d6a5a0ce54892eeefb3023aa2884a3e0b4",
+      "registry_commit": "c1c2c8027350438e419b43ed934fa114ad28801f",
+      "registry_path": "releases/3.8.0/REPO-REGISTRY.json",
+      "entrypoint": "scripts/run_pipeline_v3_6_1.py"
+    },
+    "workflow_calibration": {
+      "version": "3.8.1",
+      "path": "releases/3.8.1/",
+      "ref": "9e0a86f843ab8ee8c4e4c69d8aee1e1399b63763",
+      "registry_commit": "860d68402721a1919f0019996724fa253908270f",
+      "registry_path": "releases/3.8.1/REPO-REGISTRY.json",
+      "entrypoint": "scripts/run_pipeline_v3_6_1.py"
+    },
+    "workflow_expression_review": {
+      "version": "3.8.2",
+      "path": "releases/3.8.2/",
+      "ref": "a8627a131ae86ee43c7f3e678c5f46c5f372fbd4",
+      "registry_commit": "50ae868d31e1db08b45fe3666f9486db0eafc7d6",
+      "registry_path": "releases/3.8.2/REPO-REGISTRY.json",
+      "entrypoint": "scripts/run_pipeline_v3_6_1.py"
+    }
+  },
+  "fallback": "kb-snapshot",
+  "checked_at": "2026-11-23",
+  "bundled_snapshot": {
+    "version": "3.0.0",
+    "path": "kb-snapshot",
+    "manifest_sha256": "4730d19c0b6559eb6c836014ae407606c7744e79be79327ac8bc0fd0b638fc7e"
+  },
+  "domain_fallback_policy": {
+    "general_domains": "kb-snapshot only when manifest and every SHA match current-trust",
+    "illustration": "private illustration V2.0 full guide + Title Guide V4; exclude historical platform examples, V1.0 guidance and V3.0 workbook",
+    "ai_video": "private V4.1 business guide + 2026-11-23 team production guide and structure workbook; do not use historical production guide as current",
+    "title": "shared private Cover Title Guide V4; older rigid formulas are historical only"
+  },
+  "release": {
+    "skill_package_version": "3.8.3",
+    "skill_core_version": "3.6.1",
+    "runtime_overlay_version": "3.6.1",
+    "engine_contract_version": "3.0.0",
+    "topic_gate_contract_version": "1.3.0",
+    "expression_contract_version": "2.1.0",
+    "video_execution_contract_version": "1.1.0",
+    "decision_gateway_contract_version": "1.1.0",
+    "editorial_quality_contract_version": "3.6.1",
+    "batch_acceptance_contract_version": "2.1.0",
+    "loop_learning_contract_version": "1.2.0",
+    "knowledge_retrieval_contract_version": "2.0.0",
+    "illustration_domain_contract_version": "2.0.0",
+    "content_decision_contract_version": "1.2.0",
+    "content_proof_contract_version": "1.1.0",
+    "content_quality_gate_version": "3.5.0",
+    "marketing_quality_gate_version": "3.6.0",
+    "benchmark_governance_version": "3.6.0",
+    "source_inventory_contract_version": "1.1.0",
+    "source_evidence_contract_version": "1.0.0",
+    "content_mode_contract_version": "1.0.0",
+    "decision_competition_contract_version": "1.0.0",
+    "acceptance_15_contract_version": "1.0.0",
+    "independent_review_attestation_contract_version": "1.0.0",
+    "external_validation_contract_version": "1.0.0",
+    "asset_path_resolution_contract_version": "1.0.0",
+    "knowledge_snapshot": "20261118-evening-historical_only",
+    "ai_video_overlay": "20261122-ai-video-v5.0-samples-v1.0",
+    "ai_video_production_overlay": "20261123-team-guide-and-workbook-sample",
+    "illustration_domain_overlay": "20261123-illustration-v2.0-benchmark-lock-six-sheet",
+    "proposal_handoff_contract_version": "2.0.0",
+    "expression_calibration_contract_version": "2.0.0"
+  },
+  "private_knowledge": {
+    "schema_version": 1,
+    "repository": "wakazhangjiahuang/spoken-script-knowledge-base",
+    "repository_id": "1471932777",
+    "visibility_required": "private",
+    "registry_branch": "main",
+    "registry_path": "registries/2026-12-02.4/KNOWLEDGE-REGISTRY.json",
+    "provider": "github",
+    "registry_version": "2026-12-02.4",
+    "legacy_registry_path": "KNOWLEDGE-REGISTRY.json",
+    "registry_ref": "694497f8283538329408200d5e0f418248c02ceb",
+    "asset_ref": "318f4283eb54b7209dfc3db3fe6b1dc9ef630a25",
+    "manifest_sha256": "5c52a28f0629a9b13ccfef7f890b611fab8849256f51e2359ef1f8a7d08198c6"
+  },
+  "sealed_knowledge_snapshots": [
+    {
+      "schema_version": 1,
+      "repository": "wakazhangjiahuang/spoken-script-knowledge-base",
+      "repository_id": "1471932777",
+      "visibility_required": "private",
+      "registry_branch": "main",
+      "registry_path": "registries/2026-12-02.2/KNOWLEDGE-REGISTRY.json",
+      "provider": "github",
+      "registry_version": "2026-12-02.2",
+      "legacy_registry_path": "KNOWLEDGE-REGISTRY.json",
+      "registry_ref": "c2995893e2caafecb4b16dccbd0f7b9901139ade",
+      "asset_ref": "1e067004dea7e3e7ab850fe21580419e0f67309b",
+      "manifest_sha256": "5fc7a3baede908f5b31086d6f67d91c7cba24f3a472f437f59671a1adbd924ec"
+    }
+  ]
+}
