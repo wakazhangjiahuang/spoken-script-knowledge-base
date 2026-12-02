@@ -1,0 +1,134 @@
+{
+  "project_id": "AIVIDEO-MKT-001",
+  "archive": "AI视频商业化与内容营销Project资料包_V1.0_1202(1).zip",
+  "archive_sha256": "dbb1d505da0c99b36d0fe4c718b426a2b76f3a45582a630930560232b31bb3f0",
+  "package_status": "CANDIDATE",
+  "files": {
+    "00_Project总控/AI视频商业化与内容营销_Project_Instructions_V1.0.txt": {
+      "role": "Project 指令",
+      "status": "source_reference",
+      "path": "domains/ai-video/project-1202/00_Project总控/AI视频商业化与内容营销_Project_Instructions_V1.0.txt",
+      "sha256": "4f5967b5a228b12666774ba611db1a329add9ec2712cdfb0794d5921f69f8c0e",
+      "size_bytes": 5249
+    },
+    "01_指导书/AI视频商业化与内容营销指导书_V1.0.docx": {
+      "role": "指导书",
+      "status": "source_reference",
+      "path": "domains/ai-video/project-1202/01_指导书/AI视频商业化与内容营销指导书_V1.0.docx",
+      "sha256": "2d861b290c605ae14390f9a2e96d800bc771ef5309691089a47c1ef199bab140",
+      "size_bytes": 52183
+    },
+    "01_指导书/AI视频商业化与内容营销指导书_V1.0.pdf": {
+      "role": "指导书",
+      "status": "source_reference",
+      "path": "domains/ai-video/project-1202/01_指导书/AI视频商业化与内容营销指导书_V1.0.pdf",
+      "sha256": "51b3f618b56057e6cb586fd951b7169e4eeb963876610ea81bdc18be0c1105c4",
+      "size_bytes": 30100
+    },
+    "02_启动Prompt/AI视频商业化与内容营销_Project启动Prompt_V1.0.txt": {
+      "role": "启动 Prompt",
+      "status": "source_reference",
+      "path": "domains/ai-video/project-1202/02_启动Prompt/AI视频商业化与内容营销_Project启动Prompt_V1.0.txt",
+      "sha256": "74e2eab77d13367224785fd397c380bea13d7c163762ee36aa19154a46a212b0",
+      "size_bytes": 3394
+    },
+    "03_标杆样例/A01_用户锁定原稿_禁止修改.txt": {
+      "role": "锁定原稿或样例分析",
+      "status": "locked_source",
+      "path": "domains/ai-video/project-1202/03_标杆样例/A01_用户锁定原稿_禁止修改.txt",
+      "sha256": "1505943db5f3e9476709ed1433a65ab4ec213ce99da80d6b44d13baee0c54db7",
+      "size_bytes": 1350
+    },
+    "03_标杆样例/A01_直播视频裂变营销方法论_逐字段深度分析_V1.0.docx": {
+      "role": "锁定原稿或样例分析",
+      "status": "editorial_reference",
+      "path": "domains/ai-video/project-1202/03_标杆样例/A01_直播视频裂变营销方法论_逐字段深度分析_V1.0.docx",
+      "sha256": "934073a6525ea72073654e1cb25cbef1ef966a7845a516d4f4342d4de18caee8",
+      "size_bytes": 42903
+    },
+    "03_标杆样例/A01_直播视频裂变营销方法论_逐字段深度分析_V1.0.pdf": {
+      "role": "锁定原稿或样例分析",
+      "status": "editorial_reference",
+      "path": "domains/ai-video/project-1202/03_标杆样例/A01_直播视频裂变营销方法论_逐字段深度分析_V1.0.pdf",
+      "sha256": "9581361f1d176d3c33397d164086b3c0bb7c228cba3856c93c5bc2c6839bd07f",
+      "size_bytes": 12280
+    },
+    "03_标杆样例/样例库入库与标杆治理_V1.0.md": {
+      "role": "锁定原稿或样例分析",
+      "status": "editorial_reference",
+      "path": "domains/ai-video/project-1202/03_标杆样例/样例库入库与标杆治理_V1.0.md",
+      "sha256": "5ef394fe09f83d7bf1ea79075c798e2edf1b536cbfc7f2cfb942bb5720b8fa22",
+      "size_bytes": 1194
+    },
+    "04_选题工作台/AI视频商业化与内容营销选题工作台_V1.0.xlsx": {
+      "role": "选题工作簿",
+      "status": "source_reference",
+      "path": "domains/ai-video/project-1202/04_选题工作台/AI视频商业化与内容营销选题工作台_V1.0.xlsx",
+      "sha256": "28ea8a225fc513f393cca36aa7c8535249ab2d143c6404c50240c47700975389",
+      "size_bytes": 45112
+    },
+    "05_信息卡/AI视频口播稿十字段信息卡_A4_V1.0.pdf": {
+      "role": "信息卡或项目事实",
+      "status": "source_reference",
+      "path": "domains/ai-video/project-1202/05_信息卡/AI视频口播稿十字段信息卡_A4_V1.0.pdf",
+      "sha256": "a5a8c4f3bbcdfb9440a6535e4b95e47351381b9455402a714eff25e0571b1109",
+      "size_bytes": 4638
+    },
+    "05_信息卡/AI视频口播稿十字段信息卡_V1.0.xlsx": {
+      "role": "信息卡或项目事实",
+      "status": "source_reference",
+      "path": "domains/ai-video/project-1202/05_信息卡/AI视频口播稿十字段信息卡_V1.0.xlsx",
+      "sha256": "4e492ff1c0ef3f4ab1001034f594e91735eaea90d6c40979b97ab16e04ae9bd3",
+      "size_bytes": 11998
+    },
+    "06_事实证据与合规/AI视频事实授权与平台发布动态核验清单_V1.0.md": {
+      "role": "证据、合规或导入说明",
+      "status": "source_reference",
+      "path": "domains/ai-video/project-1202/06_事实证据与合规/AI视频事实授权与平台发布动态核验清单_V1.0.md",
+      "sha256": "5a9416f9071736d0f9cf6d4e653d4f934e9e237dfd8c8463b743ddb6d9e2243e",
+      "size_bytes": 2369
+    },
+    "07_制作模式与执行/AI视频制作模式与技术链路交接标准_V1.0.md": {
+      "role": "制作交接",
+      "status": "source_reference",
+      "path": "domains/ai-video/project-1202/07_制作模式与执行/AI视频制作模式与技术链路交接标准_V1.0.md",
+      "sha256": "a6fd8d0fd34bea6828af9ddc0ddda70ed6a1e5b44301c7e47c7f732bed6309cb",
+      "size_bytes": 2329
+    },
+    "90_原始资料与版本治理/CHANGELOG_V1.0.md": {
+      "role": "历史与来源治理",
+      "status": "historical_only",
+      "path": "domains/ai-video/archive/90_原始资料与版本治理/CHANGELOG_V1.0.md",
+      "sha256": "dddefecf9a8dcbc97a4c39c5c25afd3124880839760d6efef4fa9422d2e640ac",
+      "size_bytes": 562
+    },
+    "90_原始资料与版本治理/来源审计与版本治理_V1.0.md": {
+      "role": "历史与来源治理",
+      "status": "historical_only",
+      "path": "domains/ai-video/archive/90_原始资料与版本治理/来源审计与版本治理_V1.0.md",
+      "sha256": "f31b0e4d6939022c32222455238a9352ec2d714e33c1affc43457958c2e302fc",
+      "size_bytes": 2076
+    },
+    "PROJECT_MANIFEST.json": {
+      "role": "项目元数据",
+      "status": "source_reference",
+      "path": "domains/ai-video/project-1202/PROJECT_MANIFEST.json",
+      "sha256": "2d0cad56ba9a599bec44b154f9a3906c702350d1f876bb7460caa651c6113561",
+      "size_bytes": 4590
+    },
+    "Project资料目录预览.html": {
+      "role": "项目元数据",
+      "status": "source_reference",
+      "path": "domains/ai-video/project-1202/Project资料目录预览.html",
+      "sha256": "fa2cd927eb0e459faf4108afd555cba720d606901e48b698fdd994f9db04d7e0",
+      "size_bytes": 2785
+    },
+    "README.md": {
+      "role": "项目元数据",
+      "status": "source_reference",
+      "path": "domains/ai-video/project-1202/README.md",
+      "sha256": "3087aeeb25176d0b480d6d04f2e596c9c34c7eba4d200290fd25d04342973f18",
+      "size_bytes": 3141
+    }
+  }
+}

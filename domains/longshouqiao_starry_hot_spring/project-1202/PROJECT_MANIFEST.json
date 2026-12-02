@@ -1,0 +1,159 @@
+{
+  "package_name": "Longshouqiao_Starry_Hot_Spring_Project_Pack",
+  "package_version": "1.1",
+  "date": "2026-12-02",
+  "project_id": "LSQ-001",
+  "project_name": "长寿桥星空温泉",
+  "adapter_id": "longshouqiao_starry_hot_spring",
+  "status": "CANDIDATE",
+  "highest_expression_reference": "1202用户确认三平台口播样例",
+  "script_fields": [
+    "01目标受众",
+    "02选题",
+    "03内容切入点",
+    "04封面主标题",
+    "05封面副标题",
+    "06黄金开场0–3秒",
+    "07 3–8秒营销",
+    "08正文",
+    "09 Calling",
+    "10评论"
+  ],
+  "platform_profiles": {
+    "小红书": "城市文旅推荐＋目的地攻略＋温泉体验种草",
+    "抖音": "本地发现＋现场探店＋情侣生活方式种草",
+    "微信视频号": "本地文旅推荐＋目的地攻略＋熟人分享"
+  },
+  "verification": {
+    "sample": "USER_CONFIRMED_SAMPLE",
+    "facts": "PENDING",
+    "rights": "PENDING",
+    "blind_read": "NOT_RUN",
+    "human_read": "NOT_RUN",
+    "publication": "NOT_RUN",
+    "business_results": "NOT_RUN",
+    "skill_plugin_github": "NOT_RUN"
+  },
+  "files": [
+    {
+      "path": "00_长寿桥星空温泉Project_Instructions.txt",
+      "size_bytes": 4345,
+      "sha256": "d21e830fe428239911dbddde8d59244123bd9d82bca4ff7278c38bc69d81023d"
+    },
+    {
+      "path": "01_指导书/长寿桥星空温泉项目商业化与内容营销指导书_V3.1_1202样例对齐版.docx",
+      "size_bytes": 48996,
+      "sha256": "1de8971d91f30f025e173a6409be42ee7da5473535c07f4a308c63debf50ebdd"
+    },
+    {
+      "path": "01_指导书/长寿桥星空温泉项目商业化与内容营销指导书_V3.1_1202样例对齐版.pdf",
+      "size_bytes": 22988,
+      "sha256": "fb96ae6c943c51f13ebd31663754cd80fd8a82f5e94cd53237c858f65e1cb53d"
+    },
+    {
+      "path": "02_启动Prompt/长寿桥星空温泉Project_启动Prompt_V3.1.txt",
+      "size_bytes": 4640,
+      "sha256": "b9b93d0b55cf72ce5bc1bb4683e583ace58eddf602347aa49f1e5998c7c8bb23"
+    },
+    {
+      "path": "03_确认样例/1202_三平台已确认口播样例_逐篇深度分析_V3.1.docx",
+      "size_bytes": 43420,
+      "sha256": "45ea6749fcf501793d3f556db09641bca1a21bbcafd45cba864d3721c34eb2aa"
+    },
+    {
+      "path": "03_确认样例/1202_三平台已确认口播样例_逐篇深度分析_V3.1.pdf",
+      "size_bytes": 12478,
+      "sha256": "a6f259bcb4200e282de1e786be2837ff203484ea3682c2b22712e8364c64d8aa"
+    },
+    {
+      "path": "03_确认样例/1202_用户确认三平台口播样例_原文.txt",
+      "size_bytes": 4102,
+      "sha256": "65b2ca26ff3106650c813dc0676e3c0388071c1866db1f2c69e8456e9383a7cb"
+    },
+    {
+      "path": "04_工作台/长寿桥星空温泉项目选题与营销工作台_V3.1_1202样例对齐版.xlsx",
+      "size_bytes": 105263,
+      "sha256": "2ebdc00c6651eb683a23009ddf5d23588c6fdf334dea04f1a156e1c932fe1111"
+    },
+    {
+      "path": "05_事实与证据/素材授权与独立验证清单.md",
+      "size_bytes": 1802,
+      "sha256": "85a1109e7c24a6663478af2f73014897db82d1c65f6a34291303723788a38d26"
+    },
+    {
+      "path": "05_事实与证据/项目事实与发布门禁_F01-F17.md",
+      "size_bytes": 3111,
+      "sha256": "56a547ccfc234d1c8170c854ab36abcc56db3b99010471015d1b1f8a7709dca1"
+    },
+    {
+      "path": "06_Project导入/Project资料上传清单与使用说明.md",
+      "size_bytes": 1529,
+      "sha256": "873777bf0cee6be8527512de36335ab6390a3d3afb48f54b1d967c606c3d73ee"
+    },
+    {
+      "path": "06_Project导入/版本冲突与资料来源登记.md",
+      "size_bytes": 1468,
+      "sha256": "b7574338dc7af85d122257934212580376efe116ce95c347b8e72cf1fa9dca8f"
+    },
+    {
+      "path": "90_原始资料与历史归档/历史版本_勿作为默认调用/V3.0.1审核说明_REVIEW_DRAFT.md",
+      "size_bytes": 3277,
+      "sha256": "36693727e1be06a994bae0d7738ba69d8200292e20930f2ba558e3e717b1103b"
+    },
+    {
+      "path": "90_原始资料与历史归档/历史版本_勿作为默认调用/历史18篇20秒稿.xlsx",
+      "size_bytes": 31897,
+      "sha256": "ca034a639642d6612542aad67ab6548d5aad8fc2de8d64de9847b1b776c57146"
+    },
+    {
+      "path": "90_原始资料与历史归档/历史版本_勿作为默认调用/历史18篇深度优化稿.xlsx",
+      "size_bytes": 22479,
+      "sha256": "a03fc221e91f3438ea970a72a455157a4971fe06055f3e6b80b4a04b0c89bbf6"
+    },
+    {
+      "path": "90_原始资料与历史归档/历史版本_勿作为默认调用/历史启动Prompt_V1.0.txt",
+      "size_bytes": 6523,
+      "sha256": "577b1e58a2e2ea6a1f7babee6d2e46263915a525dd671ae80f2dac741cd89fd3"
+    },
+    {
+      "path": "90_原始资料与历史归档/历史版本_勿作为默认调用/旧版13表工作台_含通用与项目分区.xlsx",
+      "size_bytes": 63501,
+      "sha256": "af7aa93f9d778a076ce718577ca1e05523803fbe7f469be58ad980f7de27d544"
+    },
+    {
+      "path": "90_原始资料与历史归档/历史版本_勿作为默认调用/旧版拆分式温泉指导书.docx",
+      "size_bytes": 58448,
+      "sha256": "0e3d1969dec4622aeb0da557358980ae76ac945ac49cdb7c79953b81ee110b8b"
+    },
+    {
+      "path": "90_原始资料与历史归档/原始与历史资料使用说明.md",
+      "size_bytes": 558,
+      "sha256": "55771025362c7534d18bba4053f71465f21233380a130c7998fd9904fcc4d36d"
+    },
+    {
+      "path": "90_原始资料与历史归档/当前基准原件/1202_用户确认三平台口播原文.txt",
+      "size_bytes": 4102,
+      "sha256": "65b2ca26ff3106650c813dc0676e3c0388071c1866db1f2c69e8456e9383a7cb"
+    },
+    {
+      "path": "90_原始资料与历史归档/当前基准原件/V3深化校正版_温泉指导书.docx",
+      "size_bytes": 50079,
+      "sha256": "55e840601b0b1cc1a3a1abd8cb87ef02e06a532b0869e99c6f478c8fbec56f8e"
+    },
+    {
+      "path": "90_原始资料与历史归档/当前基准原件/V3深化校正版_温泉选题工作台.xlsx",
+      "size_bytes": 75263,
+      "sha256": "ca42d1eb81b0ff42154020fe0d2aa394027b30eb805ad79c47a329e0ca74cd5b"
+    },
+    {
+      "path": "91_补充参考_未核验/草本中药包产品清单_未核验不得用于营销主张.xlsx",
+      "size_bytes": 11655,
+      "sha256": "3402194efea33243b7709249162c4a830cfc5c38c417c448bf7d1064abec94b2"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 2262,
+      "sha256": "4060ee634d14927751ea50e4476d0a8e132564fe19b6f6104a9b2c5f17a545ce"
+    }
+  ]
+}
