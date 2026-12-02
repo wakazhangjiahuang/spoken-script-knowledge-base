@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "version": "2026-12-02.3",
+  "adapters": [
+    {
+      "id": "shared",
+      "domain": "shared",
+      "version": "1.0.0",
+      "status": "current",
+      "offer": "通用决策、平台规则和质量验证",
+      "business_models": [],
+      "industry_tags": [],
+      "buyer_roles": [],
+      "content_goals": [],
+      "dependencies": [],
+      "scope": "L1"
+    },
+    {
+      "id": "ai-video",
+      "domain": "ai_video",
+      "version": "2026-11-28.1",
+      "status": "current",
+      "offer": "委托AI剪辑、口播视频或数字人制作",
+      "business_models": [
+        "B2B",
+        "B2C"
+      ],
+      "industry_tags": [
+        "ai_video",
+        "content_production"
+      ],
+      "buyer_roles": [
+        "creator",
+        "producer",
+        "decision_maker",
+        "buyer"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "dependencies": [
+        "shared"
+      ],
+      "scope": "L2",
+      "aliases": [
+        "AI剪辑",
+        "数字人口播",
+        "商品误购"
+      ],
+      "source_status": "current_v3_deep_revision",
+      "production_tracks": [
+        "A",
+        "B",
+        "C"
+      ],
+      "workbook_dimensions": {
+        "audience_segments": 8,
+        "customer_decisions": 11,
+        "main_lines": 6,
+        "topic_types": 20,
+        "sheets": 11
+      },
+      "counts_source": "originals/ai-video-topic-workbench.xlsx",
+      "sources": [
+        "originals/ai-video-guide.docx",
+        "originals/ai-video-topic-workbench.xlsx"
+      ]
+    },
+    {
+      "id": "commercial-illustration",
+      "domain": "illustration",
+      "version": "2026-12-02.3",
+      "status": "current",
+      "offer": "委托商业插画、花型或系列视觉开发",
+      "business_models": [
+        "B2B"
+      ],
+      "industry_tags": [
+        "illustration",
+        "home_textile",
+        "nursery"
+      ],
+      "buyer_roles": [
+        "brand_owner",
+        "buyer",
+        "product_developer",
+        "designer",
+        "learner"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "purchase"
+      ],
+      "dependencies": [
+        "shared"
+      ],
+      "scope": "L2",
+      "aliases": [
+        "印花上新",
+        "家纺",
+        "母婴",
+        "系列开发"
+      ],
+      "source_status": "current_v3_deep_revision",
+      "workbook_dimensions": {
+        "audience_segments": 12,
+        "customer_decisions": 42,
+        "main_lines": 15,
+        "topic_types": 24,
+        "sheets": 11
+      },
+      "counts_source": "originals/illustration-topic-workbench.xlsx",
+      "sources": [
+        "originals/commercial-illustration/marketing-guide-v4.docx",
+        "originals/illustration-topic-workbench.xlsx",
+        "originals/commercial-illustration/information-card.png",
+        "originals/commercial-illustration/launch-prompt-v4.txt",
+        "originals/commercial-illustration/a01-water-play-mat.txt"
+      ]
+    },
+    {
+      "id": "local-experience",
+      "domain": "local_experience",
+      "version": "1.0.0",
+      "status": "candidate",
+      "offer": "个人或家庭购买本地现场体验",
+      "business_models": [
+        "B2C"
+      ],
+      "industry_tags": [
+        "local_experience",
+        "hospitality"
+      ],
+      "buyer_roles": [
+        "visitor",
+        "planner",
+        "payer"
+      ],
+      "content_goals": [
+        "scene_discovery",
+        "education",
+        "reservation"
+      ],
+      "dependencies": [
+        "shared"
+      ],
+      "scope": "L2",
+      "aliases": [
+        "周末周边",
+        "门票",
+        "亲子体验"
+      ]
+    },
+    {
+      "id": "hot-spring",
+      "domain": "hot_spring",
+      "version": "1.0.0",
+      "status": "superseded",
+      "offer": "兼容导向：长寿桥星空温泉统一适配器",
+      "business_models": [
+        "B2C"
+      ],
+      "industry_tags": [
+        "hot_spring",
+        "hospitality"
+      ],
+      "buyer_roles": [
+        "visitor",
+        "planner",
+        "payer"
+      ],
+      "content_goals": [
+        "scene_discovery",
+        "reservation"
+      ],
+      "dependencies": [
+        "shared"
+      ],
+      "scope": "L2",
+      "aliases": [
+        "泡汤",
+        "汤池",
+        "温泉"
+      ],
+      "canonical_adapter_id": "longshouqiao_starry_hot_spring"
+    },
+    {
+      "id": "ai-software",
+      "domain": "ai_software",
+      "version": "1.0.0",
+      "status": "candidate",
+      "offer": "购买软件授权或订阅",
+      "business_models": [
+        "B2B",
+        "B2C"
+      ],
+      "industry_tags": [
+        "ai_software"
+      ],
+      "buyer_roles": [
+        "user",
+        "budget_owner"
+      ],
+      "content_goals": [
+        "education",
+        "trial",
+        "purchase"
+      ],
+      "dependencies": [
+        "shared"
+      ],
+      "scope": "L2"
+    },
+    {
+      "id": "ai-engineering",
+      "domain": "ai_engineering",
+      "version": "1.0.0",
+      "status": "candidate",
+      "offer": "购买 AI 工程技术、审图系统或接入",
+      "business_models": [
+        "B2B"
+      ],
+      "industry_tags": [
+        "ai_engineering",
+        "drawing_review"
+      ],
+      "buyer_roles": [
+        "engineer",
+        "approver"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry"
+      ],
+      "dependencies": [
+        "shared"
+      ],
+      "scope": "L2"
+    },
+    {
+      "id": "ecommerce",
+      "domain": "ecommerce",
+      "version": "1.0.0",
+      "status": "candidate",
+      "offer": "选择及购买商品",
+      "business_models": [
+        "B2C",
+        "B2B"
+      ],
+      "industry_tags": [
+        "ecommerce"
+      ],
+      "buyer_roles": [
+        "buyer",
+        "user"
+      ],
+      "content_goals": [
+        "education",
+        "purchase"
+      ],
+      "dependencies": [
+        "shared"
+      ],
+      "scope": "L2"
+    },
+    {
+      "id": "engineering-services",
+      "domain": "engineering_services",
+      "version": "1.0.0",
+      "status": "candidate",
+      "offer": "委托建筑工程专业服务",
+      "business_models": [
+        "B2B"
+      ],
+      "industry_tags": [
+        "engineering_services",
+        "construction"
+      ],
+      "buyer_roles": [
+        "project_owner",
+        "approver"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry"
+      ],
+      "dependencies": [
+        "shared"
+      ],
+      "scope": "L2"
+    },
+    {
+      "id": "longshouqiao_starry_hot_spring",
+      "domain": "hot_spring",
+      "scope": "L2",
+      "dependencies": [
+        "shared"
+      ],
+      "version": "2026-12-02.3",
+      "status": "current",
+      "source_status": "current_v31_1202_aligned",
+      "offer": "长寿桥温泉到店体验、团体踩线及渠道合作",
+      "business_models": [
+        "B2C",
+        "B2B"
+      ],
+      "industry_tags": [
+        "hot_spring",
+        "local_experience",
+        "hospitality"
+      ],
+      "buyer_roles": [
+        "visitor",
+        "planner",
+        "payer",
+        "buyer",
+        "tour_operator"
+      ],
+      "content_goals": [
+        "scene_discovery",
+        "education",
+        "reservation",
+        "inquiry",
+        "purchase",
+        "repeat_visit"
+      ],
+      "aliases": [
+        "长寿桥",
+        "泡汤",
+        "汤池",
+        "温泉",
+        "旅行社踩线"
+      ],
+      "workbook_dimensions": {
+        "audience_segments": 21,
+        "buyer_organizations": 8,
+        "main_lines": 18,
+        "topic_types": 56,
+        "sheets": 19
+      },
+      "counts_source": "originals/longshouqiao-hot-spring-topic-workbench.xlsx",
+      "sources": [
+        "originals/longshouqiao-hot-spring-guide.docx",
+        "originals/longshouqiao-hot-spring-topic-workbench.xlsx",
+        "originals/longshouqiao-hot-spring/1202-confirmed-cases-v3.1.docx"
+      ],
+      "project_id": "LSQ-001",
+      "restricted_evidence_scope": "LSQ-001"
+    },
+    {
+      "id": "ai-product-development",
+      "domain": "ai_product_development",
+      "version": "2026-12-02.3",
+      "status": "current",
+      "offer": "为企业梳理业务并采购、试点或开发 AI 应用、业务工作流或企业系统",
+      "business_models": [
+        "B2B"
+      ],
+      "industry_tags": [
+        "ai_product",
+        "enterprise_system",
+        "marketing_system"
+      ],
+      "buyer_roles": [
+        "business_owner",
+        "decision_maker",
+        "project_lead"
+      ],
+      "content_goals": [
+        "education",
+        "inquiry",
+        "pilot",
+        "purchase"
+      ],
+      "dependencies": [
+        "shared"
+      ],
+      "scope": "L2",
+      "aliases": [
+        "AI产品开发",
+        "企业AI系统化",
+        "AI营销系统",
+        "轻量应用",
+        "技域"
+      ],
+      "sources": [
+        "originals/ai-product-development/scripts-source.txt",
+        "originals/ai-product-development/benchmark-cases.docx",
+        "originals/ai-product-development/marketing-guide-v1.docx",
+        "originals/ai-product-development/launch-prompt.txt"
+      ]
+    }
+  ]
+}
